@@ -1,0 +1,1894 @@
+{
+  "meta": {
+    "project": "Hong Kong Pigeon & Dove Empathy & Rescue Editorial Research Dossier",
+    "version": "1.0",
+    "phase": "research",
+    "language": "zh-HK (Authentic Hong Kong Traditional Chinese) + English verified sources",
+    "generated_at": "2026-12-25",
+    "strict_directory_rule": {
+      "enforced": true,
+      "policy": "Public rescue links and action buttons ONLY include verified HKPDR (香港救援鳩鴿及雀鳥) channels. Zero external animal welfare organizations or government hotlines are listed in hkpdr_directory.",
+      "rescue_routing_verified": "All rescue help requests MUST go to the HKPDR Facebook Help Group (「香港救援鳩鴿及雀鳥情報區」, https://www.facebook.com/groups/124166341585027), NOT the media/collaboration contact form or email."
+    },
+    "anti_plagiarism_verified": {
+      "enforced": true,
+      "policy": "All HKPDR concepts, rescue steps, species stories, and myth-busting narratives are written in 100% original, warm Hong Kong Traditional Chinese. Only the four explicitly attributed short HKPDR mottoes (「人人都是義工」、「自己見到自己救」、「為無聲發聲」、「生活在同一天空下」) are preserved verbatim with attribution."
+    },
+    "source_count": 62,
+    "workers_consolidated": [
+      "worker-a-hkpdr",
+      "worker-b-science",
+      "worker-c-myths"
+    ],
+    "canonical_hkpdr_domain": "https://hongkongpigeondoverescue.org/",
+    "hkpdr_www_redirect": {
+      "requested_url": "https://www.hongkongpigeondoverescue.org/",
+      "http_status": 301,
+      "canonical_url": "https://hongkongpigeondoverescue.org/",
+      "note": "Live HTTP check on 2026-12-25 confirmed that the www subdomain permanently redirects (HTTP 301) to the apex domain https://hongkongpigeondoverescue.org/."
+    }
+  },
+  "hkpdr_directory": {
+    "organization_name_zh": "香港救援鳩鴿及雀鳥",
+    "organization_name_en": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+    "founded_year": 2016,
+    "help_group_founded_year": 2017,
+    "rescue_routing_rule": {
+      "mandatory_rescue_channel_zh": "Facebook 求助群組「香港救援鳩鴿及雀鳥情報區」",
+      "mandatory_rescue_channel_url": "https://www.facebook.com/groups/124166341585027",
+      "contact_form_restriction_zh": "官網「聯絡我們」表單／聯絡電郵僅限媒體採訪、教育講座及機構合作查詢，絕不處理亦不會回覆任何傷病雀鳥求助個案；市民遇上需要協助的鳩鴿或雀鳥，必須先安頓雀鳥，再直接前往 Facebook 群組「香港救援鳩鴿及雀鳥情報區」發帖求助。",
+      "contact_form_restriction_en": "The official Contact Us form/email is strictly reserved for media, collaboration, and education inquiries; rescue requests submitted there will NOT be answered. All rescue help requests must be posted in the HKPDR Facebook Help Group (「香港救援鳩鴿及雀鳥情報區」).",
+      "source_url": "https://hongkongpigeondoverescue.org/contact-us",
+      "retrieved_at": "2026-12-25"
+    },
+    "channels": [
+      {
+        "id": "official_website",
+        "category": "official_website",
+        "name_zh": "香港救援鳩鴿及雀鳥官方網站",
+        "name_en": "Hong Kong Pigeon and Dove Rescue Official Website",
+        "url": "https://hongkongpigeondoverescue.org/",
+        "requested_url": "https://www.hongkongpigeondoverescue.org/",
+        "canonical_url": "https://hongkongpigeondoverescue.org/",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "整合鳩鴿認識、黃金五分鐘急救指南、賽鴿認知、非致命人道避孕管理資料與各個官方社群入口的核心資料庫。",
+        "verification_status": "verified_live_http_200",
+        "source_url": "https://hongkongpigeondoverescue.org/",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "facebook_help_group",
+        "category": "rescue_help_primary",
+        "name_zh": "香港救援鳩鴿及雀鳥情報區（Facebook 求助群組）",
+        "name_en": "Hong Kong Pigeon and Dove Rescue Help Group (Facebook Group)",
+        "url": "https://www.facebook.com/groups/124166341585027",
+        "canonical_url": "https://www.facebook.com/groups/124166341585027",
+        "use_for_rescue_requests": true,
+        "priority": "PRIMARY_RESCUE_ACTION",
+        "purpose_zh": "全港最主要的鳩鴿及野鳥民間互助救援平台。市民安全救起並安置傷病雀鳥後，應立即到此群組發帖描述狀況，與有經驗的熱心街坊交流急救護理、獸醫轉介及暫託支援。",
+        "verification_status": "verified_official_outbound_link_on_hkpdr_site",
+        "verification_note": "Exact URL live-extracted from official action buttons on /platforms, /contact-us, /about-us, /first-aid, and /pigeon-racing. Direct HTTP fetch to facebook.com is blocked by VM network/login walls; logged transparently in unverified_notes.",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "secondary_source_url": "https://hongkongpigeondoverescue.org/contact-us",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "platforms_hub",
+        "category": "platforms_hub",
+        "name_zh": "香港救援鳩鴿及雀鳥 — 我們的平台總覽",
+        "name_en": "HKPDR Official Platforms Hub",
+        "url": "https://hongkongpigeondoverescue.org/platforms",
+        "requested_url": "https://www.hongkongpigeondoverescue.org/platforms",
+        "canonical_url": "https://hongkongpigeondoverescue.org/platforms",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "一站式匯聚 HKPDR 旗下所有官方專頁、求助群組、義賣集資區及教學影音頻道，方便市民快速找到對應渠道。",
+        "verification_status": "verified_live_http_200",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "rescue_guide_hub",
+        "category": "rescue_guide",
+        "name_zh": "雀鳥救援總指南（救援系列）",
+        "name_en": "Bird Rescue Guide Hub",
+        "url": "https://hongkongpigeondoverescue.org/rescue",
+        "requested_url": "https://www.hongkongpigeondoverescue.org/rescue",
+        "canonical_url": "https://hongkongpigeondoverescue.org/rescue",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "帶市民由零開始分步驟判斷雀鳥是否遇險、如何安全徒手或借用衣物捉起、安置室內後的即時照料，以及辨識迷路腳環賽鴿。",
+        "sub_guides": [
+          {
+            "name_zh": "判斷雀鳥是否需要救援",
+            "url": "https://hongkongpigeondoverescue.org/how-do-i-know-when-to-rescue",
+            "source_url": "https://hongkongpigeondoverescue.org/how-do-i-know-when-to-rescue",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "name_zh": "安全捕捉傷病鳩鴿教學",
+            "url": "https://hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+            "requested_url": "https://www.hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+            "source_url": "https://hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "name_zh": "救起雀鳥後的室內安置步驟",
+            "url": "https://hongkongpigeondoverescue.org/captured-what-now",
+            "requested_url": "https://www.hongkongpigeondoverescue.org/captured-what-now",
+            "source_url": "https://hongkongpigeondoverescue.org/captured-what-now",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "name_zh": "傷病鳩鴿緊急護理須知（急救系列）",
+            "url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+            "source_url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "name_zh": "新手初步檢查指南（檢查系列）",
+            "url": "https://hongkongpigeondoverescue.org/first-aid",
+            "source_url": "https://hongkongpigeondoverescue.org/first-aid",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "name_zh": "遇見腳環賽鴿處理指南（賽鴿系列）",
+            "url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+            "source_url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+            "retrieved_at": "2026-12-25"
+          }
+        ],
+        "verification_status": "verified_live_http_200",
+        "source_url": "https://hongkongpigeondoverescue.org/rescue",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "contraceptive_methods_guide",
+        "category": "coexistence_policy",
+        "name_zh": "城市鴿群人道控制方法專頁",
+        "name_en": "Humane Contraceptive Methods for Urban Pigeon Management",
+        "url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+        "requested_url": "https://www.hongkongpigeondoverescue.org/contraceptivemethods",
+        "canonical_url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "介紹避孕鴿舍換假蛋機制及定點非致命避孕飼料（Ovocontrol）等國際實證方案，為香港探索科學且仁慈的人鳥共存出路。",
+        "verification_status": "verified_live_http_200",
+        "source_url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "facebook_fan_page",
+        "category": "public_advocacy_social",
+        "name_zh": "香港救援鳩鴿及雀鳥專頁（Facebook 專頁）",
+        "name_en": "Hong Kong Pigeon and Dove Rescue Facebook Page",
+        "url": "https://www.facebook.com/hk.pigeonndoverescue",
+        "canonical_url": "https://www.facebook.com/hk.pigeonndoverescue",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "發布社區鴿鳩故事、破解禽流感與衛生迷思的科普貼文、生命教育講座動態及政策倡議消息。",
+        "note_zh": "註：緊急求助應優先於「香港救援鳩鴿及雀鳥情報區」Facebook 群組發帖以獲得最快社區協作；專頁亦在急救頁提及可透過 Messenger 補充個案詳情。",
+        "verification_status": "verified_official_outbound_link_on_hkpdr_site",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "facebook_charity_sale_group",
+        "category": "fundraising_support",
+        "name_zh": "香港救援鳩鴿及雀鳥🐦 義賣集資區（Facebook 群組）",
+        "name_en": "HKPDR Charity Sale & Fundraising Facebook Group",
+        "url": "https://www.facebook.com/groups/2615628068762648",
+        "canonical_url": "https://www.facebook.com/groups/2615628068762648",
+        "related_site_page": "https://hongkongpigeondoverescue.org/donate",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "透過社區愛心義賣與慈善年曆等籌款活動，為獲救傷病鳩鴿籌募珍貴的診金、藥物與暫託照顧經費。",
+        "verification_status": "verified_official_outbound_link_on_hkpdr_site",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "secondary_source_url": "https://hongkongpigeondoverescue.org/donate",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "youtube_channel",
+        "category": "video_education",
+        "name_zh": "YouTube 頻道：關你鳩事〔鴿事〕 - 自己見到自己救",
+        "name_en": "YouTube Channel: 關你鳩事〔鴿事〕 - 自己見到自己救",
+        "url": "https://www.youtube.com/channel/UCBw_ingUdb-lJ8Z8qQ-J7hA",
+        "handle_url": "https://www.youtube.com/@%E9%97%9C%E4%BD%A0%E9%B3%A9%E4%BA%8B%E9%B4%BF%E4%BA%8B-%E8%87%AA%E5%B7%B1%E8%A6%8B",
+        "canonical_url": "https://www.youtube.com/channel/UCBw_ingUdb-lJ8Z8qQ-J7hA",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "以廣東話短片示範徒手救鳥、正確補水防嗆喉、急救護理與日常認識鴿鳩的實用教學影片。",
+        "verification_status": "verified_official_link_and_google_search_indexed",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "instagram_account",
+        "category": "public_advocacy_social",
+        "name_zh": "香港救援鳩鴿及雀鳥 Instagram（@hk.pigeonndoverescue）",
+        "name_en": "HKPDR Official Instagram (@hk.pigeonndoverescue)",
+        "url": "https://www.instagram.com/hk.pigeonndoverescue",
+        "site_footer_href": "http://instagram.com/hk.pigeonndoverescue",
+        "use_for_rescue_requests": false,
+        "purpose_zh": "官網頁尾連結之官方 Instagram 帳號，分享城市羽毛鄰居的日常影像與保育倡議。",
+        "verification_status": "verified_official_outbound_link_on_hkpdr_site",
+        "source_url": "https://hongkongpigeondoverescue.org/platforms",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "id": "contact_media_inquiries",
+        "category": "media_and_education_only",
+        "name_zh": "聯絡我們（僅限媒體查詢、合作及教育講座）",
+        "name_en": "Contact Us (Media, Collaboration & Education Inquiries Only)",
+        "url": "https://hongkongpigeondoverescue.org/contact-us",
+        "requested_url": "https://www.hongkongpigeondoverescue.org/contact-us",
+        "canonical_url": "https://hongkongpigeondoverescue.org/contact-us",
+        "use_for_rescue_requests": false,
+        "not_for_rescue_warning_zh": "切勿經此表單求助！此處只作傳媒聯絡、學校／社區講座及跨界合作之用，所有傷鳥求助不會獲回覆，請一律轉往「香港救援鳩鴿及雀鳥情報區」Facebook 群組。",
+        "published_plaintext_email": null,
+        "contact_mechanism": "Web contact form on /contact-us (no public plaintext email address published on site).",
+        "verification_status": "verified_live_http_200",
+        "source_url": "https://hongkongpigeondoverescue.org/contact-us",
+        "retrieved_at": "2026-12-25"
+      }
+    ]
+  },
+  "hkpdr_mission_and_rescue": {
+    "origin_and_mission": {
+      "founded_year": 2016,
+      "help_group_founded_year": 2017,
+      "monthly_impact_verified": {
+        "official_about_page_figure": "平均每月協助逾 40 隻傷病或失落的小鳥（自 2016 年成立以來，透過救援指導、生命教育、寄養與領養支援累積成果）",
+        "source_url": "https://hongkongpigeondoverescue.org/about-us",
+        "retrieved_at": "2026-12-25"
+      },
+      "core_mottoes_attributed": [
+        {
+          "motto_zh": "人人都是義工",
+          "official_en_parallel": "Every Rescue Starts with You",
+          "original_editorial_interpretation_zh": "在香港沒有專職收容鳩鴿的制度下，善意不必等待英雄降臨；只要街頭任何一位市民願意停下腳步伸手承托，那一刻你就是改寫一條小生命的守護者。",
+          "source_url": "https://hongkongpigeondoverescue.org/about-us",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "motto_zh": "自己見到自己救",
+          "official_en_parallel": "You See It, You Save It",
+          "original_editorial_interpretation_zh": "城市街角險象環生，單靠拍照打卡或留言等別人到場，往往會錯過最寶貴的救命窗；先親手將落難小鳥移離危機，再聯繫同路人接力，才是真正落地的溫柔行動。",
+          "source_url": "https://hongkongpigeondoverescue.org/about-us",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "motto_zh": "為無聲發聲",
+          "official_en_parallel": "Be the Voice of the Voiceless",
+          "original_editorial_interpretation_zh": "當社區野鴿常被誤解、驅趕甚至遭受惡意傷害時，透過以事實為本的科普、社區講座與政策對話，替不懂為自己辯白的生命爭取尊嚴與公平對待。",
+          "source_url": "https://hongkongpigeondoverescue.org/about-us",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "motto_zh": "生活在同一天空下",
+          "official_en_parallel": "Co-existing with our feathery friends under the same sky",
+          "original_editorial_interpretation_zh": "石屎森林同樣是這群羽毛鄰居世代棲息的家園；學會理解牠們的習性、放下偏見，才能在繁華香港裡為人與萬物騰出一份彼此安好的空間。",
+          "source_url": "https://hongkongpigeondoverescue.org/about-us",
+          "retrieved_at": "2026-12-25"
+        }
+      ],
+      "no_dedicated_shelter_reality": {
+        "verified_fact_zh": "香港現時並無任何官方部門或專屬動物收容中心為城市鳩鴿提供接收、醫治及復康服務；過去傷病或失飛的鴿子即使被送往一般收容機構，也往往因缺乏專屬照顧與資源而被忽略或面臨人道毀滅。",
+        "original_storytelling_angle_zh": "在動物福利的保護網中，貓狗、兔子乃至爬蟲類大多都有對應的專屬團體奔走，唯獨每天與我們擦肩而過的白鴿與斑鳩，長年落在一道看不見的縫隙裡。2016 年，幾位不忍心再目送傷鳥被放棄的香港市民聚在一起，創辦了「香港救援鳩鴿及雀鳥」（HKPDR），並在翌年（2017 年）建立「香港救援鳩鴿及雀鳥情報區」交流群組。這個完全由民間自發撐起的互助網絡，沒有龐大機構的車隊或收容所，靠的是把正確的急救知識交到每位街坊手中——讓「人人都是義工」不只是口號，而是令脆弱生命得以逃過一劫的即時奇蹟。",
+        "source_url": "https://hongkongpigeondoverescue.org/about-us",
+        "secondary_source_url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+        "retrieved_at": "2026-12-25"
+      }
+    },
+    "golden_five_minutes_rescue_guide": {
+      "concept_title_zh": "把握「黃金五分鐘」：從猶豫到出手的溫柔一步",
+      "original_storytelling_angle_zh": "在車水馬龍的香港街頭，一隻飛不起來的小鴿子若停留在路邊，往往幾分鐘內就可能面對車輛輾過、野貓突襲，甚至被不知情的路人當成雜物掃進垃圾桶。HKPDR 一直反覆提醒街坊「黃金五分鐘」的重要性——其實只要你花五分鐘，先溫柔地把牠捧起帶進安全遮蔽的地方，再發文求助，已經把牠的生機由零拉回到有希望。別擔心自己「唔識救」：鴿子沒有牙齒，鳥喙柔軟得傷不了人，接觸後只要如常以梘液徹底洗手，衛生風險微乎其微。",
+      "steps_original_zh": [
+        {
+          "step_number": 1,
+          "title_zh": "辨識求救訊號：留意落單或異於常態的羽小孩",
+          "guidance_zh": "健康的野鴿與斑鳩天生警覺、習慣成群活動。如果你發現有雀鳥獨自呆坐原地、容許人類輕易接近、雙翼下垂無法起飛、明顯有外傷流血，或是屬於純白觀賞鴿／「和平鴿」與戴著腳環的迷路賽鴿，都代表牠極可能需要立即介入照顧。",
+          "source_url": "https://hongkongpigeondoverescue.org/how-do-i-know-when-to-rescue",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "step_number": 2,
+          "title_zh": "輕柔安全拾起：徒手、外套包覆或食物引導",
+          "guidance_zh": "若小鳥極度虛弱或異常溫馴，直接以雙手由兩側輕合其翅膀捧起最為穩妥，既能防止牠受驚拍翼弄傷自己，也不會嚇壞牠。若牠仍會奔跑閃避卻飛不起來，可慢慢引導至牆角等暗處，以薄外套、毛巾或圍巾輕覆再連布抱起；若小鳥仍具警戒心停在高處，可用寵物籃配合生米、穀物或燕麥鋪出短短的引誘線，耐心等待牠步入籠內再合門。",
+          "source_url": "https://hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "step_number": 3,
+          "title_zh": "即時移入室內紙箱安置：切勿原地留低等接應",
+          "guidance_zh": "把雀鳥放進已開妥透氣孔的紙箱、紙袋或外出籠內，先帶回室內安全空間（家中、辦公室或親友暫放處），並以透光薄布蓋上營造安靜幽暗的環境，減少受驚。即使家裡原本養有貓狗，只要用紙箱或房間妥善分隔，作短期急救安置同樣安全；同時緊記不要用手頻繁撫摸虛弱的雀鳥，牠們在自然界屬被捕食者，安靜隔離才是最好的安撫。",
+          "source_url": "https://hongkongpigeondoverescue.org/captured-what-now",
+          "secondary_source_url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "step_number": 4,
+          "title_zh": "先保暖、後補水、切忌急餵固體食物",
+          "guidance_zh": "剛獲救的傷病雀鳥最怕失溫與消化停擺。請先輕觸牠的雙腳感受溫度，如羽毛淋濕要盡快弄乾，並用毛巾包好暖包墊於箱底保暖（註：若懷疑高速撞擊致腦震盪，則不宜過度加熱）。切記不要急著餵食任何固體糧食，更不可餵含奶製品的麵包或餅乾；應先待牠回溫，觀察呼吸與傷口（輕微外傷可輕壓或以粟粉止血），並嘗試提供室溫的稀釋電解水（清水與寶礦力 1:1 比例，或少許糖鹽溫水放涼）。餵水時務必避開鳥喙內部的氣門開口，絕不能強行灌水以免嗆窒；在完全康復前亦切勿替小鳥沖涼。待牠恢復飲水並順利排便後，才可少量多餐提供生穀物或十穀米。",
+          "source_url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+          "secondary_source_url": "https://hongkongpigeondoverescue.org/first-aid",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "step_number": 5,
+          "title_zh": "向「香港救援鳩鴿及雀鳥情報區」發帖接力求助",
+          "guidance_zh": "完成初步安置與觀察後（記下發現地點、精神狀態、有否流血或腳環、排便情況及大約體重），立即前往 HKPDR Facebook 群組「香港救援鳩鴿及雀鳥情報區」發帖求助，切勿發送到官網媒體聯絡表單。群組內有經驗的街坊會按每隻小鳥的獨特情況，提供個人化的後續護理建議、診所資訊或協調暫託接手。",
+          "source_url": "https://hongkongpigeondoverescue.org/contact-us",
+          "secondary_source_url": "https://hongkongpigeondoverescue.org/platforms",
+          "retrieved_at": "2026-12-25"
+        }
+      ]
+    },
+    "lost_banded_racing_pigeons": {
+      "topic_zh": "戴著腳環的迷途旅人：為何不要把賽鴿送回「原主人」？",
+      "verified_facts": [
+        {
+          "fact_zh": "賽鴿自雛鳥階段便由人類人工繁殖與餵養，缺乏野外自行覓食與避險能力；一旦在長途競翔中因惡劣天氣、體力透支或迷航掉隊，在街頭幾乎難以獨自求存。",
+          "source_url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "fact_zh": "香港賽鴿風氣曾於 1980 年代盛行（當時估計逾七百人參與），1997 年禽流感後受法例規管而大幅式微，但區內（包括中國內地及台灣跨海賽鴿，以至本地仍有少數持牌者經海陸跨境參賽）依然頻繁繁殖大批幼鴿出賽，當中極高比例未能飛返終點（例如 HKPDR 引述台灣一場南海賽事中 5,044 隻放飛賽鴿僅 36 隻歸巢）。",
+          "source_url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+          "secondary_source_url": "https://hongkongpigeondoverescue.org/rescue",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "fact_zh": "HKPDR 明確提醒：商業賽鴿界對迷途、傷病或失速的鴿子往往不會領回，甚至在被送回後面臨淘汰命運。市民若拾獲戴有腳環的鴿子，應視之為需要安置的馴養鳥，先給予急救保暖與補水，再到 HKPDR 求助群組尋求後續照料與領養支援，而非嘗試聯絡原賽鴿主。",
+          "source_url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+          "retrieved_at": "2026-12-25"
+        }
+      ],
+      "original_storytelling_angle_zh": "當你在窗台、天橋或公園遇見一隻腳踝套著塑膠或金屬色環、神情疲憊卻不怕人的鴿子，牠很可能是一隻在千里競速裡筋疲力盡的「迷途賽鴿」。這些小生命從破殼起就被圈養訓練，一生只懂得拼命向著「家」的方向飛，卻從未學過如何在車流與高樓間自行搵食。許多好心街坊第一反應是憑腳環編號尋找原飼主，但殘酷的現實是，在以勝負與賭注掛帥的賽鴿文化裡，掉隊或體弱的賽鴿往往失去利用價值，送回去反而兇多吉少。若與牠有緣在城中相遇，請先溫柔地把牠接進紙箱休息、補水回氣，再交由 HKPDR 情報區社群協助尋找願意給牠退休安老的新家——讓那雙飛累了的翅膀，從此不必再為賭注搏命。"
+    },
+    "humane_non_lethal_population_management": {
+      "topic_zh": "超越驅趕與對立：以科學與同理心共建人道鴿群管理",
+      "verified_facts": [
+        {
+          "method_zh": "開放式避孕鴿舍（Dovecotes / Open Pigeon Lofts）",
+          "mechanism_zh": "善用城市鴿高度忠於固定築巢點的行為特性，在社區或合適空間設置安全、潔淨並提供適量糧水的專屬鴿舍，吸引鴿群集中棲息與產卵，再由受訓管理員定期將受精蛋替換為假蛋（如塑膠蛋）。此舉不驚擾親鳥天性、不涉及任何殺害，既能令鴿群數量隨時間自然回落，亦便於集中清理衛生與追蹤數據。",
+          "hk_adaptability_zh": "HKPDR 團隊分別於 2024 年 7 月實地考察德國漢諾威（Hannover）的開放式避孕鴿舍運作，並於 2025 年 6 月記錄德國不倫瑞克（Braunschweig）鴿舍經驗，指出設施無需龐大基建，可靈活運用改裝貨櫃、舊式流動車、小型花園屋或公共設施附屬空間，並倡議香港透過 1 至 2 個地區試點、與動保團體協作及建立透明數據追蹤機制起步。",
+          "source_url": "https://hongkongpigeondoverescue.org/blog/pigeonloftgermanytrip",
+          "secondary_source_url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "method_zh": "定點非致命避孕飼料（Ovocontrol / 尼卡巴嗪 Nicarbazin）",
+          "mechanism_zh": "於鴿群主要聚集點架設自動定點餵食器，供應含有尼卡巴嗪（nicarbazin）的專用避孕顆粒飼料，溫和地阻斷受精卵孵化而不傷及成鳥健康。HKPDR 專頁指出，持續穩定供應下可望帶來每年約 20% 的繁殖率遞減，適合針對特定高密度社區作溫和而可持續的數量調節。",
+          "source_url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+          "retrieved_at": "2026-12-25"
+        }
+      ],
+      "original_storytelling_angle_zh": "談起香港的街頭鴿群，社會爭論往往卡在「驅趕封殺」與「於心不忍」的二元對立之中。然而，歐洲多個高密度城市的實踐早已證明，人道與市容衛生從來不是魚與熊掌。無論是順應鴿子戀家習性、以假蛋溫和取代真蛋的「開放式避孕鴿舍」，還是透過定點自動餵食器投放、不傷性命的「Ovocontrol 避孕飼料」，核心精神都在於用科學理解動物行為，從源頭平穩減低繁殖率，而非靠鐵刺、密網或飢餓去製造更多傷痛。HKPDR 近年更親赴德國漢諾威與不倫瑞克取經，把國際實證帶回香港討論——原來只要願意多走一步，我們既能守護社區環境整潔，也能體面地實踐「生活在同一天空下」的文明承諾。"
+    }
+  },
+  "species_history_and_science": {
+    "domestication_and_cliff_origin": {
+      "section_title": "從遠古海崖到香港石屎森林：人類最早的飛羽夥伴",
+      "lead_narrative": "當我們在旺角街頭、中環廣場或屋邨公園與一隻灰藍羽毛的原鴿擦肩而過，很少人會想到：牠其實是人類文明史上最早並肩同行的鳥類朋友。早在五千至一萬年前的肥沃月彎與地中海沿岸，原鴿已經與剛開始農耕定居的人類建立深厚羈絆——牠們替我們送信、陪伴我們走過戰火，甚至啟發達爾文寫出改變世界的演化論。今天牠們停在香港大廈外牆與冷氣機簷篷上，並非刻意「霸佔」城市，而是在基因記憶裡，把高聳的石屎大廈認作了祖先世代安居的海岸懸崖。",
+      "key_facts": [
+        {
+          "id": "domestication_timeline",
+          "headline": "人類歷史上最早馴化的鳥類（約 5,000 至 10,000 年前）",
+          "summary": "考古與全基因組研究顯示，原鴿（Columba livia）的馴化可追溯至約三千至一萬年前的肥沃月彎（Fertile Crescent／美索不達米亞與黎凡特一帶）及地中海盆地，伴隨新石器時代農業定居同步展開。美索不達米亞楔形文字泥板與古埃及象形文字亦證實，人類早在超過五千年前已飼養鴿子；現代超過 350 個家鴿品種，其基因皆指向中東黎凡特地區的古老馴化起源。",
+          "key_details": [
+            "全基因組分析 65 個歷史原鴿標本（包括 3 個達爾文當年的館藏標本）顯示，現今家鴿品系與敘利亞、巴勒斯坦及伊拉克一帶的野生原鴿親緣最接近。",
+            "現今全球城市所見的都市野鴿，並非外來入侵的「怪鳥」，而是千百年來陪伴人類的家鴿後代回歸半野生生活（feral descendants）。"
+          ],
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+          "secondary_source_urls": [
+            "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC2702791/"
+          ],
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "id": "human_partnership_and_war_heroes",
+          "headline": "跨越千年的信使、戰地英雄與演化論靈感",
+          "summary": "在電報與手機面世之前，原鴿是人類最可靠的高空信使，同時亦曾作為糧食、肥料來源與生活伴侶，深度融入人類社會。第一次及第二次世界大戰期間，信鴿曾為軍隊傳遞關鍵軍情、拯救無數性命；而在科學史上，達爾文在結束小獵犬號航行後多年親自飼養各種家鴿，透過觀察不同品種如何由同一祖先「野生原鴿」經人工選擇分化而來，為《物種起源》的自然選擇理論奠定重要論據。",
+          "featured_story": {
+            "title": "浴火傳信的英雄：Cher Ami（親愛的朋友）",
+            "narrative": "1918 年 10 月 4 日第一次世界大戰阿貢森林戰役中，美軍第 77 步兵師「失落營」被敵軍包圍，更慘遭友軍炮火誤擊。通信兵放出最後一隻信鴿 Cher Ami（經史密森尼博物館 2021 年 DNA 檢測證實為雄鴿）。牠在槍林彈雨中胸骨中彈、右腿幾乎被打斷，仍憑驚人意志在約一小時內飛回移動鴿舍，腿上懸掛著寫明座標與求救字句的信筒，最終助部隊獲救。法國政府向牠頒授帶棕櫚葉的戰爭十字勳章，牠的標本至今珍藏於美國史密森尼國家歷史博物館。",
+            "source_url": "https://www.si.edu/object/cher-ami%3Anmah_425415",
+            "retrieved_at": "2026-12-25"
+          },
+          "historical_irony_note": "正如美國奧杜邦學會專訪科普作家 Bethany Brookshire 所指出：人類與鴿子相伴五千年，卻在電報、手機、化肥與現代家禽業取代牠們的「功能」後，將昔日珍視的夥伴遺棄在街頭——並因為我們自己建起的城市恰好適合牠們生存，反過來稱牠們為「過時的舊手機」或討厭的害鳥。",
+          "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+          "secondary_source_urls": [
+            "https://www.si.edu/object/cher-ami%3Anmah_425415",
+            "https://www.audubon.org/magazine/new-book-explores-our-disdain-pests"
+          ],
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "id": "sea_cliff_origin_urban_home",
+          "headline": "為什麼香港高樓大廈、冷氣機槽與橋底令牠們感到安心？",
+          "summary": "野生原鴿原本棲息於歐洲、北非、中東至南亞以及大西洋沿岸的海岸峭壁、岩縫與山崖洞穴。數十萬年的演化，令牠們的雙腳與肌肉結構特別擅長站立於平坦寬闊的岩石平台，而非像林鳥般緊抓纖幼樹枝。當人類建成密密麻麻的高樓大廈、天橋底、窗台簷篷與冷氣機散熱位，在原鴿眼中，這座石屎森林簡直就是一座座遮風擋雨、視野開闊的「人工海崖」。",
+          "hong_kong_context": "香港觀鳥會《香港鳥類誌》指出，香港市區的野鴿高度依賴人工建築物作為棲息與築巢處，尤其偏愛大廈簷底、行車天橋底空隙與冷氣機外機背後的遮蔽空間；牠們即使停在公園大樹上，通常也只會選擇粗壯平穩的大樹幹，正正保留了海崖岩棲祖先的生理印記。",
+          "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+          "secondary_source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+            "https://avifauna.hkbws.org.hk/species/0050/006200"
+          ],
+          "retrieved_at": "2026-12-25"
+        }
+      ]
+    },
+    "lovable_science_and_family_life": {
+      "section_title": "細膩深情又聰明絕頂：你可能從未真正認識的鴿子",
+      "lead_narrative": "很多人以為鴿子只是街頭呆呆走來走去的小鳥，但只要蹲下來細心觀察十分鐘，再翻開近年的鳥類行為學與認知神經科學期刊，你一定會對牠們刮目相看。牠們是一生相守的伴侶、會溫柔為對方梳理羽毛、父母輪流孵蛋並雙雙分泌「鴿乳」養育雛鳥的模範爸媽；而且，牠們不但記得誰曾善待或驅趕自己，更擁有與靈長類媲美的數感、視覺文字辨識力與驚人的歸巢導航系統。",
+      "highlights": [
+        {
+          "id": "lifelong_monogamy_and_courtship",
+          "title": "一生相守的忠貞伴侶與溫柔求愛儀式",
+          "science_summary": "原鴿屬於高度社會性一夫一妻制（monogamous）的鳥類，雄鳥與雌鳥一旦配對成功，往往終身相伴、連續多個繁殖周期共同撫育後代。求愛時，雄鴿會膨起閃爍藍綠金屬光澤的頸羽，低頭鞠躬、圍著心儀對象轉圈並發出低沉溫柔的咕咕聲；配對後，雙方會透過「互相理毛」（allopreening）輕輕啄理伴侶頭頸梳理不到的羽毛，更會進行像親吻一樣的「銜喙餵食」（billing／courtship feeding），既維繫深厚感情，亦有助調節繁殖與育雛荷爾蒙節律。",
+          "observable_in_hk": "在香港公園長椅旁或屋邨花槽邊，不時會見到兩隻原鴿並肩而坐，互相替對方輕理頭頂與耳側羽毛，甚至輕輕交喙——那正是牠們日常放閃、鞏固伴侶連結的溫柔時刻。",
+          "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+          "secondary_source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533064/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136739/"
+          ],
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "id": "biparental_crop_milk",
+          "title": "爸媽輪班「餵奶」：鳥類世界極罕見的雙親鴿乳（Crop Milk）",
+          "science_summary": "在整個鳥綱中，只有極少數鳥類（鴿鳩類、紅鶴與雄性皇帝企鵝）會分泌乳狀物質育雛，而鴿子更是罕見的「雙親平等育兒」典範。築巢時由雄鴿一根根銜來枯枝草莖、雌鴿在巢中細心編築；產下通常 2 枚白色蛋後，雙方輪班孵化約 18 天——爸爸負責由上午約 10 時至下午 4 時當「日更」，媽媽則負責黃昏至翌晨的「夜更」。雛鳥破殼後，不論爸爸或媽媽，都會在與哺乳類相同的催乳素（prolactin）調控下，令嗉囊上皮細胞大量增生並脫落形成營養濃郁的「鴿乳」（crop milk），口對口反芻餵給雛鳥。",
+          "nutritional_and_immune_marvel": "澳洲 CSIRO 及迪肯大學團隊於《PLOS ONE》發表的研究指出，鴿乳與哺乳類母乳雖各自獨立演化，功能卻驚人相似：乾重含約 60%–64% 蛋白質及 30%–36% 脂肪，更富含 IgA（約 1.45 mg/mL）與 IgG 免疫抗體、抗菌轉鐵蛋白、生長因子以及益生菌與益生元，能促進雛鳥腸道菌群建立與免疫基因表現。靠著雙親日夜守護（甚至會張翅護雛擋烈日風雨、吞下蛋殼保持巢內潔淨），雛鴿在頭數天純食鴿乳，成長速度比快大型肉雞快近 3.79 倍，約 25 至 32 天便能羽翼豐滿離巢。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482181/",
+          "secondary_source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533064/",
+            "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory"
+          ],
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "id": "human_face_recognition",
+          "title": "記得誰對牠溫柔：即使換衫換位，依然認得出人類面孔",
+          "science_summary": "原鴿絕非「記性差」的傻鳥。法國研究團隊 Belguermi 等（2011）在巴黎城市公園對未經訓練的野生都市原鴿進行實地實驗：安排兩名年齡與膚色相近的研究員，一人保持安靜友善讓鴿子安心覓食，另一人則不時揮手驅趕。短短數次互動後，野鴿便迅速認出並避開曾驅趕牠們的人；更令人驚訝的是，即使兩名研究員在測試階段互換不同顏色的外套與站立位置，野鴿仍然準確避開曾展現敵意的那一位，顯示牠們記住的是穩定的人類個體與面部特徵，而非單靠衣服顏色認人。翌年英國林肯大學與維也納大學研究（Stephan, Wilkinson & Huber 2012）更在實驗室證實，經概念訓練的鴿子單憑平面照片上的人類面部特徵，即可分辨「認識的人」與「陌生人」。",
+          "empathy_takeaway": "當你在香港街頭經過一群鴿子時，放慢腳步、不去驚嚇或追趕，牠們其實感受得到，亦懂得記住每一張帶著善意與尊重的面孔。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672032/",
+          "secondary_source_urls": [
+            "https://www.sciencedaily.com/releases/2012/06/120622163056.htm"
+          ],
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "id": "remarkable_cognition_numbers_words_art_mirror",
+          "title": "被嚴重低估的頭腦：懂數序、認字形、分莫奈與畢加索，還會細察鏡中影像",
+          "science_summary": "多項發表於《Science》、《PNAS》等頂尖期刊的比較認知研究顯示，原鴿雖然與人類在演化樹上分道揚鑣逾三億年，大腦結構與靈長類截然不同，卻展現出驚人的抽象歸類與視覺記憶力：",
+          "peer_reviewed_findings": [
+            {
+              "ability": "與靈長類匹敵的抽象數序能力",
+              "detail": "紐西蘭奧塔哥大學 Scarf 等（2011，《Science》；2020 綜述）訓練原鴿按數量由少至多排列 1 至 3 個圖案後，牠們竟能將「由小到大」的抽象數序規則直接遷移至從未見過的 5 至 9 數量配對，新題準確率達 73.6%，與恆河猴的 74% 幾乎不相伯仲，同樣呈現人類數感特有的距離效應與韋伯定律。",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988827/",
+              "retrieved_at": "2026-12-25"
+            },
+            {
+              "ability": "視覺字形處理（Orthographic Processing）",
+              "detail": "Scarf 等（2016，《PNAS》）發現，原鴿學會分辨 26 至 58 個真實英文四字母單字與 7,832 個無意義字母串後，不但能以高於隨機機率認出從未學過的新英文單字，更像識字人類與狒狒一樣對常見雙字母組合及字母換位（例如把 very 調成 vrey）產生敏感反應，證明非靈長類視覺神經迴路亦具高度可塑性。",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/",
+              "retrieved_at": "2026-12-25"
+            },
+            {
+              "ability": "辨識藝術畫派：莫奈 vs 畢加索",
+              "detail": "日本慶應義塾大學渡邊茂（Watanabe）團隊（1995，《JEAB》）訓練原鴿區分莫奈與畢加索的畫作幻燈片後，牠們不只認出未曾見過的新畫作，更自發將塞尚與雷諾瓦的印象派作品歸入莫奈一類，把布拉克與馬蒂斯的立體／現代派畫作歸入畢加索一類。",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/",
+              "retrieved_at": "2026-12-25"
+            },
+            {
+              "ability": "對鏡中自我的細膩覺察（科學實事求是解讀）",
+              "detail": "德國波鴻魯爾大學 Wittek 等（2021，《Frontiers in Psychology》）以嚴謹實驗澄清：原鴿在未受訓情況下並不會直接通過經典自發鏡子紅點測試（但經先備訓練後可整合鏡像與自我指向動作，如 Epstein et al. 1981 與 Uchino & Watanabe 2014 所示）；更重要的是，未經訓練的原鴿已能自發分辨「鏡中的自己」與「玻璃後的陌生同類」，並覺察鏡像與自身動作的完全同步，處於類似猴子的自我覺察過渡層次。",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165164/",
+              "retrieved_at": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "id": "navigation_and_spatial_memory",
+          "title": "大自然的立體導航專家：多感官地圖與空間記憶",
+          "science_summary": "經過數千年馴化與選育的信鴿，能在數百公里外的陌生處找到回家之路。牛津大學（Morford et al. 2025）及神經電生理綜述（Hough 2022）指出，牠們運用精密的「地圖加指南針」（map and compass）雙步導航系統：既能藉太陽羅盤（配合生理時鐘校正）與地磁線索判定方向，又會在離巢後首三至四個月內記住隨風向變化的環境氣味，建立大氣嗅覺地圖，並結合遠距視覺地標返家。牠們大腦中的海馬體結構（hippocampal formation）更擁有類似哺乳類的位置細胞、路徑細胞與邊界模式細胞，專門記憶重要地點與飛行路線。",
+          "bonus_biology_fact": "順帶一提，鴿鳩類也是少數能「像用飲管一樣直接吸水」的鳥類——不用像大部分雀鳥般每喝一口便抬頭靠重力吞嚥，令牠們飲水更快更安全。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618438/",
+          "secondary_source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020565/",
+            "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory"
+          ],
+          "retrieved_at": "2026-12-25"
+        }
+      ]
+    },
+    "species_comparison_hk": {
+      "section_title": "香港街頭三種常見鴿鳩圖鑑：原鴿、白鴿、珠頸斑鳩點樣分？",
+      "lead_narrative": "在香港街頭，市民常常把所有灰灰白白的鴿子統稱為「白鴿」，但其實在我們屋邨、公園與馬路邊出沒的鴿鳩，至少可以清晰分辨出三類不同身世的鄰居：一是適應力極強的都市野鴿（原鴿），二是流落街頭、處境最危急的純白家鴿（白鴿），三是土生土長、脖子上戴著珍珠頸鏈的香港原生留鳥——珠頸斑鳩（街坊常親切叫牠「咕姑固」）。分清牠們，是學懂尊重與在危急時幫對忙的第一步。",
+      "comparison_dimensions": [
+        "中文及學名",
+        "香港生態身份",
+        "體型與輪廓",
+        "關鍵羽毛辨認特徵",
+        "叫聲與行為習性",
+        "築巢與棲息地",
+        "在香港面對的處境與我們可做的事"
+      ],
+      "species": [
+        {
+          "id": "rock_pigeon_hk",
+          "chinese_name": "原鴿／都市野鴿",
+          "cantonese_colloquial": "街鴿、野鴿、灰鴿（民間常籠統叫白鴿）",
+          "english_name": "Rock Pigeon / Rock Dove (Feral Pigeon)",
+          "scientific_name": "Columba livia",
+          "hk_ecological_status": {
+            "category": "香港觀鳥會名錄第 IIB 類（Category IIB）：非原生、由早期人工飼養群體逸出並於本地建立穩定族群的常見留鳥。",
+            "origin_note": "華南與香港早年曾長期有人飼養食用鴿與觀賞／信鴿；現代香港市區野鴿即源自歷代逸出或流落街頭的家鴿後代，主要集中在港島、九龍核心市區及元朗、屯門等新市鎮中心，亦偶見來自台灣等地的迷途腳環賽鴿。",
+            "source_url": "https://avifauna.hkbws.org.hk/species/0050/006200",
+            "retrieved_at": "2026-12-25"
+          },
+          "field_id_features": {
+            "size_and_build": "體長約 30–36 厘米、翼展 50–67 厘米、體重約 265–380 克；身形圓潤飽滿、胸膛厚實、頸部較粗短、尾巴較短而寬圓，站姿較挺直。",
+            "plumage": "羽色極為多變（承襲家鴿多樣基因）：經典「原色（blue-bar）」呈灰藍色，雙翼有兩條鮮明黑色橫斑、尾端具寬闊黑色尾帶，頸側在陽光下閃爍翠綠與紫紅虹彩；香港市區亦常見深灰斑點（雨點）、近全黑、紅褐色或黑白花斑個體。",
+            "call_and_behavior": "發出低沉滾動、富有節奏感的「咕嚕咕嚕」聲；高度群居，習慣成群在廣場、公園草地或街頭步履輕快地點頭覓食，受驚時整群騰空盤旋；習慣棲息於建築物平台與粗大樹幹，因祖先岩棲特性，腳趾較難緊抓細枝。",
+            "nesting": "在香港幾乎完全依賴人工建築結構群聚築巢，例如大廈外牆遮蔽凹位、行車天橋底空隙及冷氣機外機後方。",
+            "lifespan_reality": "室內妥善照料的家鴿可活逾十多年（紀錄上退役美軍信鴿 Levi 曾活到 31 歲），但街頭野鴿面對交通、掠食、營養不均與人為傷害，平均壽命往往僅約 2.4 年。",
+            "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/id",
+            "secondary_source_urls": [
+              "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+              "https://avifauna.hkbws.org.hk/species/0050/006200"
+            ],
+            "retrieved_at": "2026-12-25"
+          },
+          "empathy_note_hk": "牠們是人類歷史遺留下來的城市鄰居。以平常心和平共處、不驅趕傷害，發現受傷、纏線或虛弱無法起飛的個體時及時向專門民間鴿鳥救援社群求助，便是最實際的善意。"
+        },
+        {
+          "id": "white_pigeon_hk",
+          "chinese_name": "白鴿（純白家鴿／儀式放飛或放生白鴿）",
+          "cantonese_colloquial": "純白白鴿、放生白鴿、婚禮白鴿",
+          "english_name": "White Domestic Pigeon (white morph of Columba livia)",
+          "scientific_name": "Columba livia（家鴿白色品系／非獨立野生鳥種）",
+          "hk_ecological_status": {
+            "category": "在分類學上與原鴿屬同一物種（Columba livia），並非獨立野生「和平鴿」物種；純白色羽毛主要源於人類數百年來針對白色品系的人工選育（如白信鴿、白王鴿／肉鴿或觀賞鴿）。",
+            "hk_observation": "香港觀鳥會《香港鳥類誌》指出，全白個體在香港都市野鴿群中本屬少見，街頭偶見的全白或白化（紅眼）個體，極大機會是近期逸出或被人為放飛／放生的飼養家鴿。",
+            "source_url": "https://avifauna.hkbws.org.hk/species/0050/006200",
+            "secondary_source_urls": [
+              "https://www.allaboutbirds.org/guide/Rock_Pigeon/id"
+            ],
+            "retrieved_at": "2026-12-25"
+          },
+          "field_id_features": {
+            "size_and_build": "體型與原鴿相若；若屬肉鴿品系（如白王鴿），身形更見碩大圓胖、飛行笨重；部分個體腳部可能佩帶塑膠或鋁製識別腳環。",
+            "plumage": "全身雪白或近乎全白（大多數選育白鴿為深色眼睛，並非真正紅眼白化個體），在深色柏油路、綠樹與灰牆背景下極為搶眼。",
+            "call_and_behavior": "叫聲與原鴿相同，但往往顯得神情徬徨、孤立無援，對人類戒心極低，甚至會主動靠近行人或呆坐原地不動——因為牠們自幼在籠舍由人餵養，根本不懂如何在車水馬龍的城市中尋找水源與食物。"
+          },
+          "why_stranded_and_vulnerable": {
+            "headline": "為什麼在街頭遇見純白白鴿要特別留神？三大生存困境",
+            "reasons": [
+              {
+                "factor": "1. 雪白羽色如「行走的標靶」，猛禽鎖定風險急升",
+                "evidence": "德國馬克斯普朗克鳥類學研究所 Santos 等（2015，《Scientific Reports》）以高精度 GPS 追蹤歸巢鴿群發現，羽色越淺的鴿子遭猛禽捕食的風險顯著越高——羽色亮度每增一級，被捕食風險便暴增 73%（exp(β)=1.73, P=0.010）；同時亦印證早期研究（Rutz 2012）指出蒼鷹等猛禽會專門盯上鴿群中顏色突兀的異色個體，令純白鴿在野外毫無保護色可言。",
+                "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614540/",
+                "retrieved_at": "2026-12-25"
+              },
+              {
+                "factor": "2. 缺乏野外避險本能與覓食技能",
+                "evidence": "同一項 GPS 追蹤研究亦證實，對人類靠近越寬容（起飛逃逸距離越短，P=0.015）、以及脫離受限空間反應越慢（P=0.016）的鴿子，遭掠食者獵殺的機率顯著更高。人工籠養的婚禮白鴿、宗教放生白鴿或迷途白信鴿，既不懂辨認猛禽與流浪動物威脅，也難以融入野鴿群覓食，常因脫水、飢餓或撞車而滯留香港街頭、碼頭或公園。",
+                "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614540/",
+                "retrieved_at": "2026-12-25"
+              },
+              {
+                "factor": "3. 不當放生令馴養白鴿陷入絕境",
+                "evidence": "漁農自然護理署於 2024 年 5 月提醒公眾，將習慣人工圈養的動物放歸不適合其生存的環境會嚴重影響存活率，亦可能衝擊本地生態，呼籲市民切勿參與不當放生或儀式放飛。",
+                "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr2998.html",
+                "retrieved_at": "2026-12-25"
+              }
+            ]
+          },
+          "empathy_note_hk": "「放生」看似慈悲，對純白家鴿卻往往等同流放絕境。如果在香港街頭見到孤零零、羽毛雪白、不怕人又飛不遠的白鴿，請多看一眼——牠極可能是迷途或被不當放飛的「室內孩子」，非常需要人類伸出援手。"
+        },
+        {
+          "id": "spotted_dove_hk",
+          "chinese_name": "珠頸斑鳩",
+          "cantonese_colloquial": "斑鳩、咕姑固、珍珠鳩",
+          "english_name": "Spotted Dove (Eastern Spotted Dove)",
+          "scientific_name": "Spilopelia chinensis",
+          "hk_ecological_status": {
+            "category": "香港觀鳥會名錄第 I 類（Category I）：香港土生土長、分佈極廣的常見原生野生留鳥。",
+            "origin_note": "早於 1861 年博物學家斯文豪（Swinhoe）記錄香港鳥類時，已稱珠頸斑鳩為本地最普遍的鳩鴿。今天無論是港九市區公園、公共屋邨花槽、新界村落、農地、魚塘邊以至香港濕地公園，都能輕易聽見牠溫柔的叫聲。",
+            "source_url": "https://avifauna.hkbws.org.hk/species/0050/006600",
+            "secondary_source_urls": [
+              "https://wetlandpark.gov.hk/tc/biodiversity/beauty-of-wetlands/wildlife/spilopelia-chinensis",
+              "https://www.allaboutbirds.org/guide/Spotted_Dove/overview"
+            ],
+            "retrieved_at": "2026-12-25"
+          },
+          "field_id_features": {
+            "size_and_build": "體長約 31 厘米，但體態比圓胖的原鴿明顯修長纖細，最易分辨之處是修長、明顯超出翼尖的長尾羽。",
+            "plumage": "背部、雙翼與尾巴呈溫暖灰褐色帶淺色斑紋，胸腹帶柔和粉紅灰色，頭頂微灰；成鳥最迷人的標誌，是後頸與頸側一塊佈滿細密白色圓點的黑色斑塊，宛如戴了一條精緻的「黑底白珍珠頸鏈」（注意：剛離巢的幼鳥尚未長出這條珍珠頸斑！）。起飛展開尾羽時，外側雪白尾尖格外醒目；眼睛呈溫暖橙色，雙腿暗粉紅色。",
+            "call_and_behavior": "叫聲輕柔低沉而富有韻律，廣東話常形容為「咕－姑－固」，是香港人由細聽到大的屋邨晨光配樂。與愛成群結隊的原鴿不同，珠頸斑鳩多半單獨、一雙一對或三五成小群在草地或花槽邊覓食，停棲於樹梢、燈柱或大廈窗邊；牠們非常愛在短草地上側躺張開單翼「曬太陽浴」（sunbathing），藉陽光驅除羽蝨。求偶時，雄鳥會豎起頸羽緩緩向雌鳥鞠躬鳴唱，並有陡升拍翼、再展尾滑翔落地的優雅求偶飛行。",
+            "diet_and_nesting": "天然食性以植物種子、穀物及本土樹木落果（如細葉榕、筆管榕、烏桕等）為主；香港全年均可繁殖（高峰為 3 至 7 月），多在細葉榕、馬尾松、龍眼樹等高達約 8 米的樹枝上以少量枯枝草莖築成輕巧小巢，但近年也常在住宅冷氣機外機頂部或花槽隱蔽處安家，每窩產 2 枚白蛋。",
+            "source_url": "https://avifauna.hkbws.org.hk/species/0050/006600",
+            "secondary_source_urls": [
+              "https://wetlandpark.gov.hk/tc/biodiversity/beauty-of-wetlands/wildlife/spilopelia-chinensis",
+              "https://www.allaboutbirds.org/guide/Spotted_Dove/overview"
+            ],
+            "retrieved_at": "2026-12-25"
+          },
+          "empathy_note_hk": "若你發現屋企冷氣機頂突然出現幾根看似「很敷衍」的小樹枝和兩隻白蛋，別急著清走——那可能是土生土長的珠頸斑鳩把你的窗台當成安心托兒所，只需靜靜保持距離，大概一個月後雛鳥便會振翅高飛，還你一窗清靜與一段難忘的城市自然回憶。"
+        }
+      ],
+      "quick_id_cheat_sheet": [
+        {
+          "cue": "睇身形與尾長",
+          "rock_pigeon": "圓潤厚實、短寬尾",
+          "white_pigeon": "圓潤或偏大隻（肉鴿品系更胖）、短寬尾",
+          "spotted_dove": "修長纖細、長尾明顯超出翼尖"
+        },
+        {
+          "cue": "睇頸部特徵",
+          "rock_pigeon": "金屬綠紫光澤（無珍珠點）",
+          "white_pigeon": "全身純白（偶帶腳環）",
+          "spotted_dove": "成鳥具獨特「黑底白點珍珠頸鏈」（幼鳥未長出）"
+        },
+        {
+          "cue": "睇社交習慣",
+          "rock_pigeon": "熱愛大群聚在廣場、公園與街頭",
+          "white_pigeon": "多孤單流落街頭、對人戒心低、容易滯留原地",
+          "spotted_dove": "多獨行、一雙一對或三五小群，愛停燈柱與樹枝"
+        },
+        {
+          "cue": "睇香港身世",
+          "rock_pigeon": "人類馴化家鴿後代（都市非原生留鳥，Category IIB）",
+          "white_pigeon": "逸出或儀式／放生遺落的飼養家鴿（同屬 Columba livia，野外極脆弱）",
+          "spotted_dove": "香港土生土長原生野生留鳥（Category I）"
+        }
+      ]
+    },
+    "editorial_story_angles": [
+      {
+        "angle_id": "cliff_memory_in_hong_kong",
+        "title": "石屎森林裡的海崖記憶：我們建起高樓，牠們認出了故鄉",
+        "hook": "下一次抬頭看見原鴿停在唐樓簷篷或冷氣機槽時，試著用牠們的眼睛看香港——那不是冷冰冰的混凝土，而是延續了數十萬年的海岸峭壁。",
+        "core_message": "透過原鴿馴化五千年與岩棲祖先的演化故事，消解「野鴿霸佔人類城市」的對立感，喚起歷史同理心。",
+        "supporting_source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+          "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+          "https://avifauna.hkbws.org.hk/species/0050/006200",
+          "https://www.audubon.org/magazine/new-book-explores-our-disdain-pests"
+        ],
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "angle_id": "equal_coparenting_heroes",
+        "title": "雀鳥界的模範神隊友：輪班孵蛋、爸爸也會「餵奶」的深情爸媽",
+        "hook": "原來在公園裡看似平凡的一對鴿子，比我們想像中更懂浪漫與責任：爸爸上日更、媽媽上夜更，連餵養雛鳥的營養「鴿乳」都是雙親一起分泌。",
+        "core_message": "以輕鬆有趣、具人情味的筆觸介紹終身伴侶制、互相理毛與雙親鴿乳，讓大眾看見鴿子的情感與家庭溫度。",
+        "supporting_source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482181/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533064/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136739/",
+          "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory"
+        ],
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "angle_id": "pigeon_remembers_your_kindness",
+        "title": "牠真的記得你的臉：給香港街頭一份溫柔的「不驚嚇」",
+        "hook": "科學實驗早已證明，即使換了外套、換了位置，街頭野鴿依然分得出誰曾溫柔待牠、誰曾趕走牠——原來尊重，牠們全都看在眼裡。",
+        "core_message": "結合巴黎公園辨人實驗、人臉照片辨識、數感與認字形研究，徹底扭轉「鴿子愚笨」的刻板印象，鼓勵市民溫柔相待。",
+        "supporting_source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672032/",
+          "https://www.sciencedaily.com/releases/2012/06/120622163056.htm",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988827/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/"
+        ],
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "angle_id": "three_neighbors_field_guide",
+        "title": "「灰鴿、白鴿、咕姑固」香港街坊辨鳥指南：認清三種鄰居，讀懂純白背後的求救訊號",
+        "hook": "不是每一隻在地上走的都是同一種鳥：戴珍珠頸鏈的是土生土長珠頸斑鳩，而孤零零停在街角、不怕人的純白白鴿，往往正等待有人拉牠一把。",
+        "core_message": "透過清晰易記的本地對照圖鑑，幫助香港讀者分辨原生珠頸斑鳩與都市原鴿，並以科學數據點出純白放生／儀式鴿的致命弱點，呼籲杜絕不當放生並關注落難家鴿。",
+        "supporting_source_urls": [
+          "https://avifauna.hkbws.org.hk/species/0050/006600",
+          "https://avifauna.hkbws.org.hk/species/0050/006200",
+          "https://wetlandpark.gov.hk/tc/biodiversity/beauty-of-wetlands/wildlife/spilopelia-chinensis",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614540/",
+          "https://www.afcd.gov.hk/english/publications/publications_press/pr2998.html"
+        ],
+        "retrieved_at": "2026-12-25"
+      }
+    ]
+  },
+  "myths_and_coexistence": {
+    "myth_busting_cards": [
+      {
+        "id": "myth-01-flying-rats",
+        "myth_zh": "野鴿係「會飛的老鼠」，天生污糟又滿身病菌？",
+        "verdict_zh": "純屬半世紀前的城市標籤，與生物學事實背道而馳。",
+        "short_takeaway_zh": "「長翼老鼠」並非科學名詞，而是1966年紐約官員在公園整治風波中拋出的修辭；真實的鴿子其實非常愛乾淨，更是被人類馴化數千年後遺留在城市裡的老朋友。",
+        "explanation_zh": "「會飛的老鼠」（rats with wings）這個說法聽來順口，卻毫無生物學根據。社會學者 Colin Jerolmack 翻查《紐約時報》逾百年檔案後發現，這句標籤最早可追溯至1966年6月22日——當時紐約市公園局局長 Thomas Hoving 在談及整頓布萊恩特公園（Bryant Park）時，把鴿子形容為「長了翅膀的老鼠」，將城市空間管理焦慮與疾病恐懼打包成一句吸睛口號；1980年 Woody Allen 電影《星塵回憶》（Stardust Memories）的一句對白更令這污名紅遍全球。然而從生物學來看，老鼠屬棲身暗渠與牆隙的齧齒目哺乳動物，而都市野鴿則是日間活動、原屬人類馴化家鴿（Columba livia）的後代。牠們每日都會花上不少時間用鳥喙細心梳理羽毛（理毛行為），清除塵埃與體外寄生蟲，並分泌羽粉（powder down）維持羽毛乾爽順滑；健康鴿子極為重視清潔，之所以在鬧市街頭顯得狼狽，往往只因缺乏合適食物或被人類丟棄的髮絲、線頭纏傷腳趾，並非本性骯髒。",
+        "citations": [
+          {
+            "claim": "1966年6月22日《紐約時報》報道紐約市公園局局長 Thomas Hoving 將鴿子稱為「a rat with wings」",
+            "source_url": "https://edgeeffects.net/pigeons/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "1966年 Thomas Hoving 首創該稱呼、1980年 Woody Allen《Stardust Memories》令其普及，以及城市野鴿屬愛潔淨、被人類馴化並遺留街頭之家鴿後代",
+            "source_url": "https://www.deutsche-digitale-bibliothek.de/content/blog/tauben-von-geliebten-haustieren-urbanen-feinden-und-ausgestorbenen-arten?lang=en",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "社會學研究追蹤「rats with wings」自1966年起如何透過媒體把鴿子建構為「問題動物」",
+            "source_url": "https://pigeonpedia.com/pigeon-myths/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "雀鳥透過每日理毛清除塵埃與體外寄生蟲，而鴿子與貓頭鷹更會藉特殊羽毛分解成的羽粉（powder down）保養羽毛清潔與防水功能",
+            "source_url": "https://blog.mybirdbuddy.com/post/bird-clean-feathers",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "id": "myth-02-avian-flu",
+        "myth_zh": "見到街頭野鴿要急步走避，否則好易惹上 H5N1 禽流感？",
+        "verdict_zh": "被過度放大的恐慌——鴿子對高致病性禽流感天然抵抗力較高，並非主要傳播者。",
+        "short_takeaway_zh": "多項同行評審病毒學研究證實鴿子屬禽流感「終端宿主」（dead-end host），最新2025年實驗更顯示即使在高劑量下，鴿傳鴿及鴿傳雞的傳播率均為 0%；香港人類禽流感個案亦主要與活家禽及街市環境有關。",
+        "explanation_zh": "香港曾經歷1997年禽流感疫情，市民對「禽流感」三個字格外警惕，這份警覺完全可以理解，但把焦慮投射到街頭野鴿身上，卻與病毒學及本地監測證據不符。南非獸醫病毒學者 Celia Abolnik 於2014年在《Veterinary Microbiology》發表的全球綜合回顧指出，在6,155隻抽檢的鳩鴿科鳥類中，僅有 1.1% 驗出禽流感病毒，在正值疫區的樣本更低至 0.15%（9/6,155）；牠們即使在實驗室被強行接種病毒，排毒量亦極低且時間短促，不足以感染其他物種，屬典型的「終端宿主」。到了2025年，英國動植物衞生局團隊（Di Genova 等人）於《Journal of General Virology》發表針對當代流行株 H5N1 clade 2.3.4.4b 的最新實驗，更進一步驗證鴿子需極高病毒劑量（10^6 EID50，半數感染劑量 MID50 達 10^5 EID50）才出現可偵測感染，低及中劑量組均無感染，且在直接同籠接觸下，鴿傳鴿（0/8）及鴿傳雞（0/8）傳播率均為 0%，原因之一正是鴿子呼吸道較少禽流感病毒偏好的 α2,3 唾液酸受體。再看香港本地，衞生防護中心（CHP）明確指出人類感染禽流感主要源於接觸受感染的活家禽、病死禽鳥或活禽街市等受污染環境，而非在露天街道與健康野鴿擦身而過；漁護署及港大團隊在2006至2007年檢測多達17,592隻野鳥屍體中僅分離出33宗 H5N1，當中以水鳥、猛禽及鴉科等為主，鴿子驗出陽性的紀錄多年來僅屬極罕見個別事件（例如2002年九龍公園隔離區內及2009年屯門各一宗死鴿個案）。保持一般個人衞生便已足夠，無須對街頭鴿子杯弓蛇影。",
+        "citations": [
+          {
+            "claim": "Abolnik (2014) 全球回顧：6,155隻鳩鴿科鳥類僅 1.1% 驗出禽流感，疫區僅 0.15%（9/6,155），證實鳩鴿屬無效傳播者／終端宿主（dead-end hosts）",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/24667061/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "Di Genova 等人 (2025, Journal of General Virology)：鴿子對當代 H5N1 clade 2.3.4.4b 易感性低（MID50=10^5 EID50），直接同籠接觸下鴿傳鴿 0%（0/8）、鴿傳雞 0%（0/8）；英國自2021年10月起死鳥被動監測中僅 0.66%（23/3,465）鳩鴿呈 H5 陽性",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12444787/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "香港衞生防護中心（CHP）常見問題指出人類主要透過接觸受感染活家禽、禽鳥或其分泌物／受污染濕街市環境感染禽流感",
+            "source_url": "https://www.chp.gov.hk/en/features/38619.html",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "香港漁護署／港大2006年1月至2007年10月檢測17,592隻野鳥屍體，僅分離出33宗 H5N1 病毒",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4070294/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "香港2009年屯門良德街一隻野鴿屍體經野鳥監測確診 H5N1 之罕見個別紀錄",
+            "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr1194.html",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "id": "myth-03-droppings-fungi-psittacosis",
+        "myth_zh": "在公園經過鴿群或踩到鴿糞，就會感染隱球菌腦膜炎或鸚鵡熱？",
+        "verdict_zh": "對一般健康路人風險極低；關鍵在科學清潔與基本衞生，而非妖魔化雀鳥。",
+        "short_takeaway_zh": "62年全球醫學文獻僅記錄176宗野鴿傳人病例；真正需要防範的是乾掃大量陳年積聚鳥糞所揚起的塵埃，以及嚴重免疫力受損人士的高濃度暴露。",
+        "explanation_zh": "我們不應誇大風險，亦不應迴避真實的公共衞生知識。野鴿排泄物若在密閉或少人清理的簷篷、冷氣機槽長期厚積風乾，確實可能滋生新型隱球菌（Cryptococcus neoformans），而部分雀鳥亦有機會攜帶引致鸚鵡熱的鸚鵡熱衣原體（Chlamydia psittaci）。不過，瑞士巴塞爾大學學者 Daniel Haag-Wackernagel 與 H. Moch 於2004年在《Journal of Infection》系統性回顧了1941至2003年間全球所有文獻，發現整整62年間有紀錄由野鴿傳染人類的疾病個案合共僅有176宗，且當中 99.4% 是透過吸入含菌氣溶膠（揚塵）引致；研究明確總結，即使對經常近距離接觸巢穴的從業員而言，整體風險依然非常低，唯有免疫力嚴重受損的患者（例如晚期愛滋病或接受強效免疫抑制治療人士），其感染真菌的風險才會顯著上升近千倍。美國疾控中心（CDC）亦指出，新型隱球菌廣泛存在於全球土壤與環境之中，大多數吸入孢子的健康人士都不會發病。至於鸚鵡熱，香港衞生防護中心（CHP）指出其可用適當抗生素有效治療，並建議市民在處理鳥糞或清潔受污染處所時先以清水或消毒劑濕潤表面，切勿乾掃、用吸塵機或高壓水槍激起粉塵，並佩戴手套及外科口罩，接觸後以清水及梘液徹底洗手。把風險放回正確比例，做好溫和而務實的衞生習慣，便能安心與雀鳥共享城市空間。",
+        "citations": [
+          {
+            "claim": "Haag-Wackernagel & Moch (2004, Journal of Infection)：1941–2003年全球僅記錄176宗由野鴿傳人病例，99.4%經氣溶膠傳播；對一般人風險極低，嚴重免疫功能低下者真菌感染風險高近千倍",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/15066331/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "美國 CDC 指出大多數暴露於環境中新型隱球菌（Cryptococcus neoformans）的健康人士不會發病，感染主要見於免疫力受損人士",
+            "source_url": "https://www.cdc.gov/cryptococcosis/about/index.html",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "香港衞生防護中心（CHP）鸚鵡熱指引：可用抗生素有效治療；清理鳥糞前應先以水或消毒劑濕潤表面，避免乾掃、吸塵或高壓水槍揚塵，並用清水及梘液徹底洗手",
+            "source_url": "https://www.chp.gov.hk/tc/healthtopics/content/24/5613.html",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "美國 CDC 預防鸚鵡熱指引：清潔前先弄濕表面，避免乾掃或吸塵揚塵，處理受污染環境時佩戴手套與口罩",
+            "source_url": "https://www.cdc.gov/psittacosis/prevention/index.html",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "id": "myth-04-culling-works",
+        "myth_zh": "只要大規模捉走或撲殺野鴿，社區鴿群數目就會自然清零？",
+        "verdict_zh": "科學上已被反覆證實無效，反而觸發「真空效應」與補償性繁殖。",
+        "short_takeaway_zh": "巴塞爾、巴塞隆拿等歐洲城市數十年的慘痛經驗顯示，只要食物與築巢條件未變，撲殺留下的空位會迅速被周邊鴿群填補，殘酷又徒勞。",
+        "explanation_zh": "面對社區鴿群聚集，直覺上最「快靚正」的念頭往往是捕捉或撲殺，但城市生態學數據早已證明這條路行不通。當一個區域的鴿子被大量移除，當地原本充裕的棲息位與食物資源頓時出現空缺——這在生態學上稱為「真空效應」（vacuum effect）。鄰近未受控區域的年輕野鴿會迅速遷入補位，而留下來的鴿子因競爭大減、食物更充裕，存活率與繁殖次數反而會補償性上升（compensatory reproduction）。文獻記錄顯示，瑞士巴塞爾在1980年代曾透過撲殺令當地鴿群銳減 80%，但短短數週內族群便反彈回原本甚至更大規模；西班牙巴塞隆拿於1983至1991年間長期捕捉撲殺（單次行動曾捕走362隻），前後普查卻發現整體數量毫無顯著下降。2022年發表於《Animals》期刊的城市生態研究亦證實，移除個體無法長遠減少野鴿數量，只要500米範圍內仍有其他鴿群，受控建築物便會被迅速重新佔領。正因如此，越來越多國際都會放棄既殘忍又白花公帑的撲殺，轉向從源頭管理環境承載力、設立社區管理鴿舍及採用人道避孕等長遠方案。",
+        "citations": [
+          {
+            "claim": "巴塞爾1980年代撲殺80%野鴿後數週即回彈至原規模甚至更多，巴塞隆拿1983–1991年捕捉撲殺亦無顯著減少數量",
+            "source_url": "https://www.intechopen.com/chapters/66330",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "2022年《Animals》研究證實以移除個體控制野鴿長遠無效，鄰近500米內之源頭鴿群會透過遷入迅速重新佔領空缺",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101645/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "2026年綜述指出捕捉或撲殺極少能長遠解決問題，因新鳥會迅速遷入補位；巴塞隆拿自2016年起因此放棄捕捉撲殺改推人道節育",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663504/",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "id": "myth-05-domesticated-abandoned",
+        "myth_zh": "都市野鴿係唔係外來「害鳥」，天生鍾意騷擾人類生活？",
+        "verdict_zh": "絕非如此！牠們是人類馴化五千年後遺留在城市裡的家鴿後代，本性溫順愛家。",
+        "short_takeaway_zh": "高樓簷篷在原鴿眼中就像祖先的海岸懸崖；理解牠們的演化記憶並採用溫和物理防築巢設計與社區鴿舍，就能和平共存。",
+        "explanation_zh": "現代城市原鴿（Columba livia）源自人類五千多年前在新石器時代馴化的家鴿，牠們曾是戰地信使、書信夥伴與科學研究對象，因人類選育而保留了全年繁殖本能。當高樓大廈與冷氣機簷篷在香港林立，牠們的岩棲本能只把這些平穩凹位認作故鄉海崖，絕非刻意騷擾居民。透過妥善蓋好社區垃圾桶、在確認沒有鳥蛋及雛鳥時使用溫和物理防停設計（而非傷害性膠水或利器），並支持德國奧格斯堡模式管理鴿舍與人道避孕等科學方案，我們既能守護潔淨市容，也能給予每雙小翅膀應有的尊重。",
+        "citations": [
+          {
+            "claim": "全基因組分析確認現代都市野鴿源於人類馴化數千年的家鴿後代",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "claim": "德國多市採用奧格斯堡管理鴿舍以假蛋替換實現溫和人道減量與市容潔淨",
+            "source_url": "https://www.mlv.nrw.de/wp-content/uploads/2024/03/2021_MfT_Stadttauben-Umfrage_final.pdf",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      }
+    ],
+    "hk_public_health_surveillance_facts": {
+      "citation_only_not_rescue_directory": true,
+      "summary_zh": "綜合香港衞生防護中心（CHP）、漁農自然護理署（AFCD）及香港大學等長期公共衞生與野鳥監測資料，加上國際同行評審病毒學與傳染病研究，證據一致指向：野鴿並非香港高致病性禽流感（HPAI）的主要宿主或擴增者；一般健康市民在戶外街頭與野鴿共處的染病風險極低，重點在於針對活禽風險、積聚鳥糞揚塵及高危免疫力低下人士作理性防護。",
+      "verified_facts": [
+        {
+          "topic": "香港人類禽流感主要感染途徑（CHP）",
+          "fact_zh": "香港衞生防護中心（CHP）明確指出，人類感染禽流感主要透過接觸受感染的活禽鳥或家禽（活或死）、其分泌物及排泄物，或受污染環境（如活家禽街市與濕街市）；人傳人效率低。",
+          "source_url": "https://www.chp.gov.hk/en/features/38619.html",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "香港及全球禽流感最新監測背景（CHP 2026年12月週報）",
+          "fact_zh": "截至2026年12月22日發布的香港衞生防護中心《禽流感報告》（第22卷第51期），全球自2013年3月起錄得1,568宗人類感染甲型禽流感（H7N9）個案，最後一宗早於2019年4月5日報告；香港持續監測本地及外地人類個案與野鳥樣本，報告與歷史紀綠中並無將香港人類禽流感個案歸因於日常街頭偶遇健康野鴿。",
+          "source_url": "https://www.chp.gov.hk/files/pdf/2026_avian_influenza_report_vol22_wk51.pdf",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "香港歷史野鳥屍體大規模 H5N1 監測結果（AFCD / 港大）",
+          "fact_zh": "2006年1月至2007年10月香港加強野鳥監測期間，漁護署及港大團隊共檢驗17,592隻涵蓋16個目、82個屬的野鳥屍體，僅分離出33宗 H5N1 高致病性禽流感病毒（佔比不足 0.2%），而且在2003年至研究期間從未於健康野生雀鳥或水鳥樣本中分離出 H5N1；同期漁護署亦曾公布在一年內抽取6,400份野鳥及候鳥新鮮糞便作 H5 測試，結果全數呈陰性。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4070294/",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "香港新鮮野鳥糞便與寵物鳥監測數據（AFCD 歷史公報）",
+          "fact_zh": "漁護署2007年1月公布年度監測數字顯示，全年收集的6,400份野生及候鳥新鮮糞便樣本全數對 H5 禽流感呈陰性；約10,000隻送檢死鳥中僅17隻呈陽性，足見野鳥日常環境帶毒率極低。",
+          "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr663.html",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "香港野鴿 H5N1 陽性屬極罕見個別事件（AFCD 紀錄）",
+          "fact_zh": "香港自2002年底起長期進行死鳥監測，野鴿僅在極少數年份錄得個別零星死鳥確診（如2002年12月九龍公園禽流感隔離區內1隻及2009年4月屯門良德街1隻）；近年香港野鳥 H5N1 確診個案則多見於遷徙水鳥或猛禽（例如2021年濕地公園黑臉琵鷺、2022年米埔白腰杓鷸及遊隼等）。",
+          "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr1194.html",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "2025年當代 H5N1 clade 2.3.4.4b 病毒學實驗（《Journal of General Virology》）",
+          "fact_zh": "Di Genova 等人（2025）以當代流行的 H5N1 clade 2.3.4.4b 病毒測試48隻家鴿與24隻雞隻，發現鴿子需極高劑量（10^6 EID50，MID50=10^5 EID50）才出現低水平排毒，無明顯臨床病徵或組織病變，且在直接同籠接觸下鴿傳鴿（0/8）及鴿傳雞（0/8）傳播率均為 0%。該研究亦引用英國自2021年10月起死鳥被動監測數據，顯示3,465隻鳩鴿科死鳥中僅23隻（0.66%）檢出 H5 高致病性禽流感。",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12444787/",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "全球鳩鴿科禽流感綜合回顧（Abolnik 2014）",
+          "fact_zh": "Abolnik（2014，《Veterinary Microbiology》）整合全球6,155隻鳩鴿科樣本及1944年起22項實驗感染研究，指出總陽性率僅 1.1%，疫區僅 0.15%，實證鳩鴿對禽流感（包括高致病性毒株）屬排毒量低於跨物種感染門檻的「終端宿主」。",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24667061/",
+          "retrieved_at": "2026-12-25"
+        },
+        {
+          "topic": "鴿糞真菌與鸚鵡熱之真實風險與防護（Haag-Wackernagel & Moch 2004；CHP；CDC）",
+          "fact_zh": "1941至2003年間全球僅有176宗有紀錄之野鴿傳人病例（99.4%經吸入氣溶膠），當中以鸚鵡熱衣原體與新型隱球菌為主。美國 CDC 指出大多數接觸環境隱球菌的健康人不會發病，感染主要影響嚴重免疫功能低下人士；香港 CHP 則提醒清理鳥糞或受污染環境時應先灑水或消毒液潤濕表面、避免乾掃／吸塵／高壓水槍揚塵、佩戴手套與外科口罩，並於事後以清水和梘液徹底洗手。",
+          "source_url": "https://www.chp.gov.hk/tc/healthtopics/content/24/5613.html",
+          "retrieved_at": "2026-12-25"
+        }
+      ]
+    },
+    "humane_non_lethal_coexistence": {
+      "why_lethal_culling_fails": {
+        "title_zh": "為何撲殺與驅捕註定失效：生態學的「真空效應」",
+        "summary_zh": "撲殺看似即時見效，實際上只是騰出城市食物與築巢空缺，迅速吸引周邊500米內的野鴿遷入，並令餘下鴿群因競爭減少而提高繁殖與幼鳥存活率。巴塞爾1980年代撲殺八成鴿群後數週即回彈、巴塞隆拿1983–1991年長期捕捉亦無顯著減量，均證實單靠殺戮無法長遠管理都市鴿群。",
+        "evidence": [
+          {
+            "case": "瑞士巴塞爾（1980年代）與西班牙巴塞隆拿（1983–1991）",
+            "detail_zh": "巴塞爾曾透過人道毀滅減少80%野鴿，惟短短數週內因周邊幼鴿與外來族群遷入，數量便回復原狀甚至增加；巴塞隆拿1983至1991年持續捕捉撲殺（單次曾捕362隻），前後普查卻未見數量顯著下跌。",
+            "source_url": "https://www.intechopen.com/chapters/66330",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "case": "空間管理與500米再殖民研究（2022，《Animals》）",
+            "detail_zh": "研究追蹤11棟受控建築物發現，野鴿每日活動半徑一般不超過300至500米；若500米範圍內仍有未管理鴿群，移除個體後的地點會被極速重新佔領，證實單點移除長遠無效。",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101645/",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      "supervised_urban_dovecotes_augsburg_model": {
+        "title_zh": "社區管理鴿舍與「換假蛋」模式（奧格斯堡模式 / Augsburg Model）",
+        "summary_zh": "源自德國奧格斯堡並廣泛應用於數十個德國及歐洲城市的「管理鴿舍」方案，透過在合適地點興建有專人照料的都市鴿舍，以潔淨安全的專屬棲息與築巢環境吸引鴿群入內安居，再由管理人員或義工定期將真蛋換成石膏或塑膠假蛋，既讓鴿子自然完成孵蛋本能、免受驚嚇，又可溫和而穩定地從源頭減少新生雛鳥，同時將絕大部分鳥糞集中留在鴿舍內作衞生清理，大大改善街道整潔並及早照料傷病鴿鳥。",
+        "key_mechanisms_zh": [
+          "以潔淨安全的專屬巢箱吸引街頭鴿群自然進駐管理鴿舍，取代無序的街頭築巢",
+          "定期將鴿蛋換成石膏／塑膠假蛋（egg swapping），在不傷害成鳥及不干擾親鳥孵蛋本能下，近乎完全阻斷多餘繁殖",
+          "鴿群大部分日常時間停留於鴿舍內，絕大部分排泄物集中於舍內並由專人定期清理消毒，顯著減低周邊街道及大廈外牆清潔成本",
+          "讓管理人員與動保義工可持續監察鴿群健康，及時處理纏線、外傷或病弱個體"
+        ],
+        "european_evidence": [
+          {
+            "location": "德國多市（奧格斯堡、亞琛、法蘭克福、科隆、卡爾斯魯厄、慕尼黑、蒂賓根等）",
+            "detail_zh": "德國北萊茵-威斯特法倫州農業與消費者保護部（MLV NRW）發布之全國71個城市調查顯示，至少38個參與城市已設或正規劃「奧格斯堡模式」管理鴿舍；在21個評估成效的城市中，16個認同項目成本與成效相稱，16個獲當地媒體正面報道，多數由市政府與動保團體／義工合作營運。",
+            "source_url": "https://www.mlv.nrw.de/wp-content/uploads/2024/03/2021_MfT_Stadttauben-Umfrage_final.pdf",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "location": "瑞士與德國延伸方案（固定鴿舍與貨櫃流動鴿舍）",
+            "detail_zh": "近年德國除傳統固定建築鴿舍外，亦發展出改裝貨櫃形式的流動管理鴿舍，具備選址靈活、可按社區需要調動及預算易控等優點，為高密度城市提供更具彈性的借鏡。",
+            "source_url": "https://urbanpigeons.ch/stadttauben-in-der-schweiz-gastbeitrag/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "location": "英國薩里希思（Camberley）及巴黎等歐洲城市",
+            "detail_zh": "英國 Camberley 地區議會與商戶及地區動保團體合作設立管理鴿舍並換假蛋，三年內成功穩定市中心鴿群數量並大幅減少敏感區域鳥糞滋擾，花費遠低於過往屢試屢敗的撲殺開支。",
+            "source_url": "http://www.picasuk.com/alternatives_to_lethal_bird_control.html",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      "contraceptive_feed_ovocontrol_nicarbazin": {
+        "title_zh": "人道口服避孕糧（OvoControl / 尼卡巴嗪 Nicarbazin）",
+        "summary_zh": "以尼卡巴嗪（Nicarbazin）為有效成分的鳥類專用避孕飼料（如美國國家環境保護局 EPA 註冊的 OvoControl® P，以及歐洲使用的 Ovistop®、R12®），能暫時影響鳥蛋卵黃膜形成而令蛋無法孵化，完全無損成鳥健康，且停藥後生育能力可自然恢復，屬可逆、非致命的節育工具。科學綜述同時提醒，避孕糧需連續數年穩定投放，並配合減低街頭隨意食物來源及族群監測，方能發揮最大長遠成效。",
+        "mechanism_and_safety_zh": "尼卡巴嗪原為家禽業使用數十年的抗球蟲藥物，其活性成分 DNC（4,4'-dinitrocarbanilide）會暫時干擾蛋黃外層卵黃膜（vitelline membrane）結構，使受精卵無法成功孵化。效果完全可逆，停餵數日後鴿子便會恢復正常繁殖力；香港漁護署於2021年亦引述海外及世衞研究指出，妥善使用下對鳥類並無明顯副作用，在自然環境中亦可分解，對環境影響輕微。",
+        "scientific_evidence": [
+          {
+            "study": "西班牙巴塞隆拿三年實地節育研究（González-Crespo & Lavín 2022，《Animals》）",
+            "detail_zh": "巴塞隆拿市政府自2016年摒棄無效的捕捉撲殺後改推尼卡巴嗪節育方案，研究追蹤受處理鴿群三年，證實連續實施三年後鴿群數量成功減少 55.26%。",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8997112/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "study": "2026年尼卡巴嗪城市鴿群管理綜述（《Animals》/ PMC13663504）",
+            "detail_zh": "整合歐美逾二十年研究、EPA（OvoControl® P）及歐洲監管評估與長期實戰，指出短期（約一年）評估可能低估累積效果，建議採取「族群監測＋持續數年避孕＋環境與減少食物來源管理」三管齊下框架，才能實現人道、穩定而可持續的減量。",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663504/",
+            "retrieved_at": "2026-12-25"
+          },
+          {
+            "study": "香港漁護署野鴿避孕藥試驗計劃（2021年9月啟動）",
+            "detail_zh": "漁護署於2021年9月17日在中西區、九龍城區及西貢區三個野鴿聚集點展開為期兩年的尼卡巴嗪避孕飼料試驗計劃，並委託香港城市大學擔任顧問負責數據收集與成效評估，顯示香港官方亦曾積極探索非致命避孕方案。",
+            "source_url": "https://www.info.gov.hk/gia/general/202109/17/P2021091700529.htm",
+            "retrieved_at": "2026-12-25"
+          }
+        ]
+      },
+      "practical_urban_hygiene_and_coexistence_habits_zh": [
+        "【妥善處理廚餘與垃圾】外出用餐或行經公園時將食剩麵包屑、飯菜封袋棄置於有蓋垃圾桶，從源頭減少鴿群在人流密集處爭食聚集。",
+        "【溫和防築巢不傷鳥】如冷氣機位或窗台長期被野鴿築巢造成困擾，在確認沒有鳥蛋及雛鳥後，可用傾斜防停板、保護網等物理阻隔方法溫和防範，切忌使用黏鳥膠、有毒物質或尖刺傷鳥。",
+        "【科學清潔鳥糞】若家居外牆或露台積聚較多乾燥鳥糞，清潔前先噴灑清水或稀釋消毒液濕潤，佩戴手套與外科口罩抹除，切勿乾掃或以高壓水柱四濺揚塵，事後以清水和梘液徹底洗手。",
+        "【以觀察與理解取代驅趕】向小朋友分享鴿子愛潔淨、專一築巢與照顧幼雛的生態知識，遇見健康鴿子保持自然距離、和平共處。"
+      ]
+    },
+    "editorial_story_angles": [
+      {
+        "id": "angle-01-origin-of-a-slur",
+        "title_zh": "一句改變命運的口號：由和平象徵到「會飛的老鼠」，人類點解對鴿子變了心？",
+        "hook_zh": "1966年夏天紐約一個公園整頓記者會，一句「rats with wings」如何在一代人之間，把陪伴人類數千年的忠誠信使貼上污名標籤？",
+        "editorial_direction_zh": "以輕鬆講故事的方式回顧1966年 Thomas Hoving 與1980年電影如何塑造刻板印象，再對照原鴿每日細心梳理羽毛、用羽粉保持潔淨的真實生態，溫柔邀請讀者放下既定偏見，重新細看街角那對低頭理毛的灰羽身影。",
+        "tone": "溫暖敘事、歷史與科普交織、零說教感"
+      },
+      {
+        "id": "angle-02-science-over-fear",
+        "title_zh": "當恐慌遇上數據：翻開香港監測紀錄與2025年最新病毒研究，還原街頭野鴿的真實健康風險",
+        "hook_zh": "行過公園見到幾隻鴿子在腳邊散步，究竟會唔會惹到禽流感或腦膜炎？數據俾到一個令人安心得多嘅答案。",
+        "editorial_direction_zh": "以清晰圖卡拆解三層實證——香港 CHP 與 AFCD 長期監測（17,592隻死鳥僅33宗 H5N1、6,400份新鮮野鳥糞便全陰性）、2014年與2025年國際病毒學研究（鴿傳鴿及鴿傳雞均為 0%），以及誠實講清隱球菌與鸚鵡熱的正確防護（濕抹不乾掃、事後洗手），既科學嚴謹又消除不必要恐慌。",
+        "tone": "理性清晰、誠實平衡、安心務實"
+      },
+      {
+        "id": "angle-03-why-culling-never-works",
+        "title_zh": "點解「捉走晒就冇事」從來行不通？從巴塞爾到巴塞隆拿的城市共存功課",
+        "hook_zh": "瑞士巴塞爾曾撲殺八成鴿子，點解幾個禮拜後又回復原狀？原來大自然早有一套叫「真空效應」的法則。",
+        "editorial_direction_zh": "用淺白生動的比喻解釋「真空效應」與500米再殖民機制，對比歐洲城市由撲殺轉型為德國「奧格斯堡管理鴿舍換假蛋」及巴塞隆拿三年減量逾五成半的人道避孕實績，讓香港讀者看見：慈悲與有效管理從來不是對立面。",
+        "tone": "啟發性、國際視野、建設性"
+      },
+      {
+        "id": "angle-05-clean-balcony-gentle-heart",
+        "title_zh": "屋企冷氣機頂有鴿築巢點算好？一份唔傷鳥又顧衞生的香港街坊實用手冊",
+        "hook_zh": "香港高樓林立，石屎簷篷在鴿子眼中就像祖先的懸崖峭壁——遇上「不速之客」，其實有比硬趕更聰明、更安心的處理方法。",
+        "editorial_direction_zh": "結合物理防停設計與 CHP／CDC 科學清潔步驟（先濕潤後擦拭、避免乾掃與高壓水槍揚塵、戴手套口罩、徹底洗手），提供一套香港屋苑街坊即睇即用的平和應對指南，化解生活摩擦，減少對立情緒。",
+        "tone": "實用貼心、港式街坊語境、解決痛點"
+      }
+    ]
+  },
+  "verified_sources": [
+    {
+      "url": "https://hongkongpigeondoverescue.org/",
+      "source_url": "https://hongkongpigeondoverescue.org/",
+      "title": "Hong Kong Pigeon and Dove Rescue — Homepage",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/about-us",
+      "source_url": "https://hongkongpigeondoverescue.org/about-us",
+      "title": "關於香港救援鳩鴿及雀鳥 — HKPDR About Us",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/rescue",
+      "source_url": "https://hongkongpigeondoverescue.org/rescue",
+      "title": "香港救援鳩鴿及雀鳥 - 雀鳥救援 — Rescue Hub",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/how-do-i-know-when-to-rescue",
+      "source_url": "https://hongkongpigeondoverescue.org/how-do-i-know-when-to-rescue",
+      "title": "When to Rescue a Pigeon — 雀鳥救援認知與病毒篇",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+      "source_url": "https://hongkongpigeondoverescue.org/how-to-catch-a-pigeon",
+      "title": "Rescuing a Pigeon — 如何捕捉需要救援的鴿子或斑鳩",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/captured-what-now",
+      "source_url": "https://hongkongpigeondoverescue.org/captured-what-now",
+      "title": "捉左喇，然後呢？ — I captured a pigeon in need, now what?",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+      "source_url": "https://hongkongpigeondoverescue.org/urgent-first-aid",
+      "title": "鳩鴿急救系列 — Found a Sick or Injured Pigeon?",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/first-aid",
+      "source_url": "https://hongkongpigeondoverescue.org/first-aid",
+      "title": "雀鳥急救 — 檢查系列",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+      "source_url": "https://hongkongpigeondoverescue.org/pigeon-racing",
+      "title": "遇到賽鴿 — Pigeon Racing",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+      "source_url": "https://hongkongpigeondoverescue.org/contraceptivemethods",
+      "title": "Contraceptive Methods for population control — 城市鴿群控制方法",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/platforms",
+      "source_url": "https://hongkongpigeondoverescue.org/platforms",
+      "title": "香港救援鳩鴿及雀鳥 - 平台 — Platforms Hub",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/contact-us",
+      "source_url": "https://hongkongpigeondoverescue.org/contact-us",
+      "title": "Contact 1 — 聯絡我們（合作及媒體查詢）",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/donate",
+      "source_url": "https://hongkongpigeondoverescue.org/donate",
+      "title": "Donate — 購買義賣產品支持我們",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://hongkongpigeondoverescue.org/blog/pigeonloftgermanytrip",
+      "source_url": "https://hongkongpigeondoverescue.org/blog/pigeonloftgermanytrip",
+      "title": "探索開放式避孕鴿舍：從德國 Hannover 經驗反思香港現行政策",
+      "publisher": "Hong Kong Pigeon and Dove Rescue (HKPDR)",
+      "http_status": 200,
+      "verification_method": "live_http_200_and_browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://www.youtube.com/@%E9%97%9C%E4%BD%A0%E9%B3%A9%E4%BA%8B%E9%B4%BF%E4%BA%8B-%E8%87%AA%E5%B7%B1%E8%A6%8B/shorts",
+      "source_url": "https://www.youtube.com/@%E9%97%9C%E4%BD%A0%E9%B3%A9%E4%BA%8B%E9%B4%BF%E4%BA%8B-%E8%87%AA%E5%B7%B1%E8%A6%8B/shorts",
+      "title": "YouTube Channel Search Verification: 關你鳩事〔鴿事〕 - 自己見到自己救",
+      "publisher": "YouTube (HKPDR Official Channel)",
+      "http_status": null,
+      "verification_method": "google_search_live_verified",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-a-hkpdr"
+      ],
+      "citation_role": "hkpdr_official_channel_and_mission"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667084/",
+      "title": "Redefining the Evolutionary History of the Rock Dove, Columba livia, Using Whole Genome Sequences",
+      "publisher": "Molecular Biology and Evolution (PMC)",
+      "year": 2023,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2702791/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2702791/",
+      "title": "From wild animals to domestic pets, an evolutionary view of domestication",
+      "publisher": "PNAS (PMC)",
+      "year": 2009,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+      "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/overview",
+      "title": "Rock Pigeon Overview — All About Birds",
+      "publisher": "Cornell Lab of Ornithology",
+      "year": 2026,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_citation"
+    },
+    {
+      "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+      "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+      "title": "Rock Pigeon Life History — All About Birds",
+      "publisher": "Cornell Lab of Ornithology",
+      "year": 2026,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_citation"
+    },
+    {
+      "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/id",
+      "source_url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/id",
+      "title": "Rock Pigeon Identification — All About Birds",
+      "publisher": "Cornell Lab of Ornithology",
+      "year": 2026,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_citation"
+    },
+    {
+      "url": "https://www.si.edu/object/cher-ami%3Anmah_425415",
+      "source_url": "https://www.si.edu/object/cher-ami%3Anmah_425415",
+      "title": "Cher Ami (Catalog No. 30714)",
+      "publisher": "Smithsonian Institution — National Museum of American History",
+      "year": 2021,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "historical_museum_citation"
+    },
+    {
+      "url": "https://www.audubon.org/magazine/new-book-explores-our-disdain-pests",
+      "source_url": "https://www.audubon.org/magazine/new-book-explores-our-disdain-pests",
+      "title": "A New Book Explores Our Disdain for Pests",
+      "publisher": "National Audubon Society (Audubon Magazine)",
+      "year": 2023,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "cultural_history_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482181/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482181/",
+      "title": "Functional Similarities between Pigeon 'Milk' and Mammalian Milk: Induction of Immune Gene Expression and Modification of the Microbiota",
+      "publisher": "PLOS ONE (PMC)",
+      "year": 2012,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533064/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533064/",
+      "title": "Pigeon during the Breeding Cycle: Behaviors, Composition and Formation of Crop Milk, and Physiological Adaptation",
+      "publisher": "Life (Basel) (PMC)",
+      "year": 2023,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136739/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136739/",
+      "title": "Effects of sexual pairing pattern on behaviour and reproductive performance in domestic pigeons",
+      "publisher": "Poultry Science (PMC)",
+      "year": 2026,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672032/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672032/",
+      "title": "The Role of Animal Cognition in Human-Wildlife Interactions (reviewing Belguermi et al. 2011 Paris feral pigeon feeder discrimination study)",
+      "publisher": "Frontiers in Psychology (PMC)",
+      "year": 2020,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2012/06/120622163056.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2012/06/120622163056.htm",
+      "title": "Birds can recognize people's faces and know their voices (summarizing Stephan, Wilkinson & Huber 2012, Avian Biology Research)",
+      "publisher": "University of Lincoln via ScienceDaily",
+      "year": 2012,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988827/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988827/",
+      "title": "Columban Simulation Project 2.0: Numerical Competence and Orthographic Processing in Pigeons and Primates (reviewing Scarf et al. 2011 Science)",
+      "publisher": "Frontiers in Psychology (PMC)",
+      "year": 2020,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056114/",
+      "title": "Orthographic processing in pigeons (Columba livia)",
+      "publisher": "PNAS (PMC)",
+      "year": 2016,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/",
+      "title": "Pigeons' discrimination of paintings by Monet and Picasso",
+      "publisher": "Journal of the Experimental Analysis of Behavior (PMC)",
+      "year": 1995,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165164/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165164/",
+      "title": "Mirror Self-Recognition in Pigeons: Beyond the Pass-or-Fail Criterion",
+      "publisher": "Frontiers in Psychology (PMC)",
+      "year": 2021,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618438/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618438/",
+      "title": "Map and compass navigation: the mechanism and ontogeny of animal maps",
+      "publisher": "Animal Behaviour (PMC)",
+      "year": 2025,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020565/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020565/",
+      "title": "Neural Substrates of Homing Pigeon Spatial Navigation: Results From Electrophysiology Studies",
+      "publisher": "Frontiers in Psychology (PMC)",
+      "year": 2022,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://avifauna.hkbws.org.hk/species/0050/006200",
+      "source_url": "https://avifauna.hkbws.org.hk/species/0050/006200",
+      "title": "Rock Dove Columba livia 原鴿 — The Avifauna of Hong Kong",
+      "publisher": "Hong Kong Bird Watching Society (HKBWS)",
+      "year": 2025,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_ecological_citation_only_not_rescue_directory"
+    },
+    {
+      "url": "https://avifauna.hkbws.org.hk/species/0050/006600",
+      "source_url": "https://avifauna.hkbws.org.hk/species/0050/006600",
+      "title": "Spotted Dove Spilopelia chinensis 珠頸斑鳩 — The Avifauna of Hong Kong",
+      "publisher": "Hong Kong Bird Watching Society (HKBWS)",
+      "year": 2025,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_ecological_citation_only_not_rescue_directory"
+    },
+    {
+      "url": "https://wetlandpark.gov.hk/tc/biodiversity/beauty-of-wetlands/wildlife/spilopelia-chinensis",
+      "source_url": "https://wetlandpark.gov.hk/tc/biodiversity/beauty-of-wetlands/wildlife/spilopelia-chinensis",
+      "title": "生物多樣性 — 鳥類：珠頸斑鳩 (Spilopelia chinensis)",
+      "publisher": "Hong Kong Wetland Park (AFCD)",
+      "year": 2018,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_ecological_citation_only_not_rescue_directory"
+    },
+    {
+      "url": "https://www.allaboutbirds.org/guide/Spotted_Dove/overview",
+      "source_url": "https://www.allaboutbirds.org/guide/Spotted_Dove/overview",
+      "title": "Spotted Dove Overview — All About Birds",
+      "publisher": "Cornell Lab of Ornithology",
+      "year": 2026,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "ornithological_citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614540/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614540/",
+      "title": "Personality and morphological traits affect pigeon survival from raptor attacks",
+      "publisher": "Scientific Reports (PMC)",
+      "year": 2015,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "scientific_citation"
+    },
+    {
+      "url": "https://www.afcd.gov.hk/english/publications/publications_press/pr2998.html",
+      "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr2998.html",
+      "title": "AFCD urges public to think carefully before releasing animals (Cap. 169 warning)",
+      "publisher": "Agriculture, Fisheries and Conservation Department (HKSAR)",
+      "year": 2024,
+      "verification_method": "google:browse",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-b-science"
+      ],
+      "citation_role": "welfare_law_reference_only_not_rescue_directory"
+    },
+    {
+      "url": "https://edgeeffects.net/pigeons/",
+      "source_url": "https://edgeeffects.net/pigeons/",
+      "title": "Why Pigeons Can't Be Pigeonholed",
+      "publisher": "Edge Effects (Center for Culture, History, and Environment, University of Wisconsin–Madison)",
+      "publication_date": "2019-09-26",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "factual_history_and_sociology_citation_only"
+    },
+    {
+      "url": "https://www.deutsche-digitale-bibliothek.de/content/blog/tauben-von-geliebten-haustieren-urbanen-feinden-und-ausgestorbenen-arten?lang=en",
+      "source_url": "https://www.deutsche-digitale-bibliothek.de/content/blog/tauben-von-geliebten-haustieren-urbanen-feinden-und-ausgestorbenen-arten?lang=en",
+      "title": "Pigeons - from beloved pets, urban enemies and extinct species",
+      "publisher": "Deutsche Digitale Bibliothek (German Digital Library)",
+      "publication_date": "2024-10-29",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "factual_history_and_biology_citation_only"
+    },
+    {
+      "url": "https://pigeonpedia.com/pigeon-myths/",
+      "source_url": "https://pigeonpedia.com/pigeon-myths/",
+      "title": "Pigeon Myths Fact-Checked: 22 Beliefs Rated by Science",
+      "publisher": "Pigeonpedia (citing Colin Jerolmack, Social Problems 2008)",
+      "publication_date": "2026-12-09",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "factual_sociology_citation_only"
+    },
+    {
+      "url": "https://blog.mybirdbuddy.com/post/bird-clean-feathers",
+      "source_url": "https://blog.mybirdbuddy.com/post/bird-clean-feathers",
+      "title": "Feather Maintenance in Birds - Preening and Molting",
+      "publisher": "Bird Buddy Blog",
+      "publication_date": "2022-08-16",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "factual_ornithology_citation_only"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24667061/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24667061/",
+      "title": "A current review of avian influenza in pigeons and doves (Columbidae)",
+      "publisher": "Veterinary Microbiology (PubMed PMID: 24667061)",
+      "publication_date": "2014-06-04",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_virology_citation_only"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12444787/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12444787/",
+      "title": "Pigeons exhibit low susceptibility and poor transmission capacity for H5N1 clade 2.3.4.4b high pathogenicity avian influenza virus",
+      "publisher": "Journal of General Virology (PMC12444787, Animal and Plant Health Agency UK)",
+      "publication_date": "2025-09-17",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_virology_citation_only"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4070294/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4070294/",
+      "title": "Analysis of H5N1 avian influenza infections from wild bird surveillance in Hong Kong from January 2006 to October 2007",
+      "publisher": "Avian Pathology (PMC4070294, AFCD Tai Lung Veterinary Laboratory & HKU)",
+      "publication_date": "2009-03-25",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_hk_surveillance_citation_only"
+    },
+    {
+      "url": "https://www.chp.gov.hk/en/features/38619.html",
+      "source_url": "https://www.chp.gov.hk/en/features/38619.html",
+      "title": "Frequently Asked Questions on Avian Influenza",
+      "publisher": "Centre for Health Protection (CHP), Department of Health, HKSAR",
+      "publication_date": "2024-05-08",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_public_health_citation_only"
+    },
+    {
+      "url": "https://www.chp.gov.hk/files/pdf/2026_avian_influenza_report_vol22_wk51.pdf",
+      "source_url": "https://www.chp.gov.hk/files/pdf/2026_avian_influenza_report_vol22_wk51.pdf",
+      "title": "Avian Influenza Report Volume 22, Number 51 (Dec 13–19, 2026)",
+      "publisher": "Centre for Health Protection (CHP), Department of Health, HKSAR",
+      "publication_date": "2026-12-22",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_public_health_citation_only"
+    },
+    {
+      "url": "https://www.afcd.gov.hk/english/publications/publications_press/pr663.html",
+      "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr663.html",
+      "title": "AFCD Press Release on Wild Bird & Pet Bird Avian Influenza Surveillance",
+      "publisher": "Agriculture, Fisheries and Conservation Department (AFCD), HKSAR",
+      "publication_date": "2007-01-06",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_surveillance_citation_only"
+    },
+    {
+      "url": "https://www.afcd.gov.hk/english/publications/publications_press/pr1194.html",
+      "source_url": "https://www.afcd.gov.hk/english/publications/publications_press/pr1194.html",
+      "title": "Feral pigeon confirmed positive for H5N1",
+      "publisher": "Agriculture, Fisheries and Conservation Department (AFCD), HKSAR",
+      "publication_date": "2009-05-02",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_surveillance_citation_only"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15066331/",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15066331/",
+      "title": "Health hazards posed by feral pigeons",
+      "publisher": "Journal of Infection (PubMed PMID: 15066331)",
+      "publication_date": "2004-05-15",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_epidemiology_citation_only"
+    },
+    {
+      "url": "https://www.cdc.gov/cryptococcosis/about/index.html",
+      "source_url": "https://www.cdc.gov/cryptococcosis/about/index.html",
+      "title": "About Cryptococcosis",
+      "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "publication_date": "2024-04-24",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "public_health_citation_only"
+    },
+    {
+      "url": "https://www.chp.gov.hk/tc/healthtopics/content/24/5613.html",
+      "source_url": "https://www.chp.gov.hk/tc/healthtopics/content/24/5613.html",
+      "title": "鸚鵡熱 (Psittacosis)",
+      "publisher": "香港衞生防護中心 (CHP)",
+      "publication_date": "2025-05-28",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_public_health_citation_only"
+    },
+    {
+      "url": "https://www.cdc.gov/psittacosis/prevention/index.html",
+      "source_url": "https://www.cdc.gov/psittacosis/prevention/index.html",
+      "title": "Preventing Psittacosis",
+      "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "publication_date": "2024-05-15",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "public_health_citation_only"
+    },
+    {
+      "url": "https://www.intechopen.com/chapters/66330",
+      "source_url": "https://www.intechopen.com/chapters/66330",
+      "title": "Ecology of Feral Pigeons: Population Monitoring, Resource Selection, and Management",
+      "publisher": "IntechOpen (peer-reviewed book chapter)",
+      "publication_date": "2019",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "academic_urban_ecology_citation_only"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101645/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101645/",
+      "title": "Source Areas as a Key Factor Contributing to the Recovery Time of Controlled Feral Pigeon Colonies",
+      "publisher": "Animals (PMC9101645)",
+      "publication_date": "2022",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_urban_ecology_citation_only"
+    },
+    {
+      "url": "https://www.mlv.nrw.de/wp-content/uploads/2024/03/2021_MfT_Stadttauben-Umfrage_final.pdf",
+      "source_url": "https://www.mlv.nrw.de/wp-content/uploads/2024/03/2021_MfT_Stadttauben-Umfrage_final.pdf",
+      "title": "Erfahrungen mit Stadttaubenprojekten nach dem 'Augsburger Modell' und Praxisbeispiele",
+      "publisher": "Ministry of Agriculture and Consumer Protection of North Rhine-Westphalia (MLV NRW) / Menschen für Tierrechte",
+      "publication_date": "2024-03",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "municipal_policy_study_citation_only"
+    },
+    {
+      "url": "https://urbanpigeons.ch/stadttauben-in-der-schweiz-gastbeitrag/",
+      "source_url": "https://urbanpigeons.ch/stadttauben-in-der-schweiz-gastbeitrag/",
+      "title": "From Unsatisfactory Practices to New Approaches (Augsburg Model & Mobile Pigeon Lofts)",
+      "publisher": "Urban Pigeons Switzerland",
+      "publication_date": "2026-09-09",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "policy_reference_citation_only"
+    },
+    {
+      "url": "http://www.picasuk.com/alternatives_to_lethal_bird_control.html",
+      "source_url": "http://www.picasuk.com/alternatives_to_lethal_bird_control.html",
+      "title": "Alternatives to Lethal Bird Control (Camberley Managed Loft Case Study)",
+      "publisher": "Pigeon Control Advisory Service (PiCAS UK)",
+      "publication_date": "n.d.",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "case_study_citation_only"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8997112/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8997112/",
+      "title": "Use of Fertility Control (Nicarbazin) in Barcelona: An Effective yet Respectful Method towards Animal Welfare for the Management of Conflictive Feral Pigeon Colonies",
+      "publisher": "Animals (PMC8997112)",
+      "publication_date": "2022-03-29",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_urban_ecology_citation_only"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663504/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663504/",
+      "title": "Nicarbazin-Based Fertility Control for Urban Pigeon Management",
+      "publisher": "Animals (PMC13663504)",
+      "publication_date": "2026-10-07",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "peer_reviewed_urban_ecology_citation_only"
+    },
+    {
+      "url": "https://www.info.gov.hk/gia/general/202109/17/P2021091700529.htm",
+      "source_url": "https://www.info.gov.hk/gia/general/202109/17/P2021091700529.htm",
+      "title": "Trial Programme of Using Contraceptive Drug on Feral Pigeons launched",
+      "publisher": "HKSAR Government Press Release (info.gov.hk / AFCD)",
+      "publication_date": "2021-09-17",
+      "verification_method": "google_search_live_excerpt",
+      "retrieved_at": "2026-12-25",
+      "workers": [
+        "worker-c-myths"
+      ],
+      "citation_role": "hk_policy_citation_only"
+    }
+  ],
+  "verification_audit_notes": {
+    "worker_a_unverified_notes": [
+      {
+        "item": "Direct destination-page HTTP checks on Facebook & Instagram URLs",
+        "urls": [
+          "https://www.facebook.com/groups/124166341585027",
+          "https://www.facebook.com/hk.pigeonndoverescue",
+          "https://www.facebook.com/groups/2615628068762648",
+          "https://www.instagram.com/hk.pigeonndoverescue"
+        ],
+        "reason": "Exact outbound hrefs were live-extracted directly from HKPDR's official /platforms, /contact-us, /donate, and site footer on 2026-12-25 (and /calendar prints https://www.facebook.com/groups/2615628068762648 verbatim). However, direct HTTP resolution to facebook.com and instagram.com is unavailable from this VM's network allowlist and Facebook private groups sit behind login walls, so live destination-side HTTP status and current member counts on Facebook/Instagram could not be independently pinged.",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "item": "Public plaintext email address for HKPDR media/education inquiries",
+        "url": "https://hongkongpigeondoverescue.org/contact-us",
+        "reason": "HKPDR does not publish a plaintext email address on /contact-us (nor on /about-us, /our-team, /education-tours-talks, or /media-and-news); media and education inquiries are submitted via the embedded Squarespace web contact form on /contact-us. Only Squarespace's generic placeholder 'user@domain.com' appears in page markup.",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "item": "Direct HTTP fetch of YouTube channel destination page",
+        "url": "https://www.youtube.com/channel/UCBw_ingUdb-lJ8Z8qQ-J7hA",
+        "reason": "Extracted directly from HKPDR's live /platforms page and footer; the matching channel name ('關你鳩事〔鴿事〕 - 自己見到自己救') and handle URL (@關你鳩事鴿事-自己見) were confirmed in Google Search results on 2026-12-25, though direct browse/curl to youtube.com was restricted by sandbox/tool access rules.",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "worker_b_unverified_notes": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21647649/",
+        "item": "Belguermi et al. (2011) Animal Cognition direct PubMed abstract page",
+        "reason": "Direct google:browse timed out on pubmed.ncbi.nlm.nih.gov during live fetch; verified instead via live-browsed peer-reviewed review Goumas et al. (2020) Frontiers in Psychology (PMC7672032), which summarizes the Paris urban-park coat-swapping feeder experiment in full."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22194568/",
+        "item": "Scarf, Hayne & Colombo (2011) Science direct PubMed abstract page",
+        "reason": "Direct google:browse timed out on pubmed.ncbi.nlm.nih.gov; verified instead via live-browsed peer-reviewed paper by the same authors, Scarf & Colombo (2020) Frontiers in Psychology (PMC6988827), which reports the exact 2011 novel-pair accuracy (73.6% pigeons vs 74% monkeys)."
+      },
+      {
+        "url": "https://www.britannica.com/animal/feral-pigeon",
+        "item": "Britannica feral pigeon entry",
+        "reason": "Direct google:browse timed out; replaced by live-verified Cornell Lab of Ornithology (All About Birds) and peer-reviewed PMC articles (PMC10667084, PMC2702791)."
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Columba_livia/",
+        "item": "University of Michigan Animal Diversity Web Columba livia account",
+        "reason": "Direct google:browse timed out; replaced by live-verified Cornell Lab of Ornithology Life History and peer-reviewed PMC articles (PMC10533064, PMC13136739)."
+      },
+      {
+        "url": "https://www.darwinproject.ac.uk/letters/darwins-life-letters/darwin-letters1866-survival-fittest",
+        "item": "Darwin Correspondence Project 1866 pigeon variation letter page",
+        "reason": "Direct google:browse timed out; Darwin's pigeon breeding & evolutionary theory evidence verified live via Cornell Lab of Ornithology (All About Birds Overview), PMC10667084 (which sequenced 3 specimens from Darwin's collection), and PMC2702791."
+      },
+      {
+        "url": "https://www.info.gov.hk/gia/general/202201/19/P2022011900362.htm",
+        "item": "HKSAR Gov press release LegCo Q7 on animal release and feeding",
+        "reason": "Direct google:browse timed out on info.gov.hk; Hong Kong mercy-release animal welfare and Cap. 169 penalties verified live via AFCD Press Release pr2998.html (2024-05-14)."
+      }
+    ],
+    "worker_c_unverified_notes": [
+      {
+        "item": "Direct full-page fetch via google:browse / curl",
+        "status": "blocked_by_environment",
+        "reason": "在非互動模式下，google:browse 多次因等待用戶授權而逾時（User interaction timed out），而虛擬機終端機 curl 無法解析外網域名（exit code 6）。因此所有來源網址與原文數據均已改經 google_search 於 2026-12-25 即時檢索並從回傳的原文段落核實；如需完整 PDF 逐頁驗證，須於支援互動瀏覽或開放白名單的環境補驗。"
+      },
+      {
+        "item": "香港 AFCD／香港城市大學兩年期野鴿避孕飼料試驗之最終百分比數據報告",
+        "status": "not_fully_verified_live",
+        "reason": "即時檢索確認漁護署於2021年9月17日展開兩年尼卡巴嗪避孕糧試驗並委託城大作顧問評估，但未能在搜尋摘要中取得城大最終評估報告的確實減量百分比數字，故本檔未引述任何未經核實的試驗結果百分比。"
+      },
+      {
+        "item": "2008年至2026年香港 AFCD 野鳥屍體監測按物種劃分之完整累積統計表",
+        "status": "partially_verified_live",
+        "reason": "已核實2006年1月至2007年10月完整同行評審數據（17,592隻死鳥中33宗 H5N1）、2006年度6,400份新鮮糞便全陰性、2009年屯門單一死鴿紀錄、英國2021年後3,465隻鳩鴿僅 0.66% 陽性及 CHP 2026年第51週週報，但未能直接下載漁護署2008–2026年歷年完整逐年物種統計總表，故不作跨年度精確總數推斷。"
+      },
+      {
+        "item": "美國 EPA 對 OvoControl® P 的完整註冊編號及最初批准年份原文頁",
+        "status": "partially_verified_live",
+        "reason": "已在 PMC13663504（2026年綜述）核實 OvoControl® P 為美國 EPA 註冊之尼卡巴嗪鴿類節育產品（EPA Registration No. 80224 系列），但未直接瀏覽 epa.gov 原始註冊證書頁，故正文中不寫出未直接核對的細項編號與單獨年份。"
+      }
+    ]
+  }
+}

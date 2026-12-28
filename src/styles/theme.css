@@ -1,0 +1,185 @@
+/* ==========================================================================
+   ITEM 11: Unified "同一天空下" Translucent Sky-Blue Glass + Pigeon Grey
+   + Metallic Iridescent Purple-Green Theme System
+   ========================================================================== */
+
+:root {
+  /* Continuous Sky-Air Background Canvas Palette */
+  --sky-top: #dcebf7;
+  --sky-mid: #edf5fc;
+  --sky-low: #d2e1ee;
+  --pigeon-haze: rgba(116, 128, 144, 0.14);
+
+  /* Translucent Feather-Glass Surfaces */
+  --glass-surface: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(216, 232, 246, 0.48) 55%,
+    rgba(118, 131, 146, 0.2) 100%
+  );
+  --glass-surface-strong: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(226, 239, 250, 0.66) 58%,
+    rgba(148, 163, 184, 0.26) 100%
+  );
+  --glass-surface-dark: linear-gradient(
+    135deg,
+    rgba(22, 32, 44, 0.72) 0%,
+    rgba(30, 44, 58, 0.56) 55%,
+    rgba(45, 62, 78, 0.44) 100%
+  );
+  --glass-blur: blur(22px) saturate(145%);
+  --glass-shadow:
+    0 18px 44px rgba(22, 32, 44, 0.08),
+    0 2px 10px rgba(13, 148, 136, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+
+  /* Metallic Iridescent Rock-Pigeon Neck Accents (restrained, jewelry-like sheen) */
+  --irid-emerald: #2dd4bf;
+  --irid-teal: #0d9488;
+  --irid-teal-deep: #0f766e;
+  --irid-violet: #8b5cf6;
+  --irid-silver: #e2e8f0;
+  --pigeon-slate: #475569;
+  --sunset-amber: #d97706;
+  --sunset-honey: #f5b971;
+
+  /* High-Contrast Editorial Typography (WCAG AA+ guaranteed) */
+  --ink-900: #16202c; /* Deep Feather Ink */
+  --ink-700: #334155; /* Cool Charcoal */
+  --ink-500: #475569;
+  --exif-teal: #0f766e; /* Deep Iridescent Teal */
+  --paper-100: #f8fbfe;
+  --slate-950: #16202c;
+  --slate-900: #1e2a38;
+  --slate-800: #2b3a4b;
+  --teal-neck: #2dd4bf;
+  --teal-deep: #0f766e;
+  --honey-gold: #f5b971;
+  --rescue-amber: #f59e0b;
+  --rescue-amber-dark: #b45309;
+
+  --font-display: 'Cormorant Garamond', 'Noto Serif TC', 'Songti TC', Georgia, serif;
+  --font-body: 'Noto Sans HK', 'PingFang HK', 'Hiragino Sans CNS', 'Microsoft JhengHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+}
+
+@keyframes iridescentSheen {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+html {
+  background-color: var(--sky-mid);
+  color: var(--ink-900);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  color: var(--ink-900);
+  line-height: 1.72;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse 90% 50% at 15% 12%, rgba(45, 212, 191, 0.08), transparent 60%),
+    radial-gradient(ellipse 80% 45% at 86% 28%, rgba(139, 92, 246, 0.07), transparent 58%),
+    radial-gradient(ellipse 100% 60% at 50% 65%, var(--pigeon-haze), transparent 72%),
+    linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 46%, var(--sky-low) 100%);
+  background-attachment: fixed;
+}
+
+/* Restrained 1px Metallic Iridescent Purple-Green Glass Surface Helper */
+.feather-glass {
+  position: relative;
+  background: var(--glass-surface);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+  border: 1px solid rgba(226, 232, 240, 0.65);
+}
+
+.feather-glass::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    125deg,
+    rgba(226, 232, 240, 0.85) 0%,
+    rgba(45, 212, 191, 0.42) 28%,
+    rgba(139, 92, 246, 0.34) 54%,
+    rgba(13, 148, 136, 0.38) 78%,
+    rgba(226, 232, 240, 0.82) 100%
+  );
+  background-size: 240% 240%;
+  animation: iridescentSheen 12s ease infinite;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* ITEM 3 & ITEM 12: Seamless Sky-Glass Atmospheric Section Bridges (ZERO black gaps!) */
+.sky-glass-bridge {
+  position: relative;
+  height: clamp(2.4rem, 5vh, 4.2rem);
+  margin-top: -2rem;
+  z-index: 8;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(220, 235, 247, 0) 0%,
+    rgba(220, 235, 247, 0.72) 52%,
+    rgba(237, 245, 252, 0.96) 100%
+  );
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Scroll-Coupled Cinema Rack-Focus Elevation */
+.rack-focus-reveal {
+  transition:
+    filter 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.6s ease;
+}
+
+.rack-focus-reveal--pending {
+  filter: blur(5px);
+  transform: translate3d(0, 18px, 0);
+  opacity: 0.72;
+}
+
+.rack-focus-reveal--sharp {
+  filter: blur(0px);
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feather-glass::before {
+    animation: none !important;
+  }
+  .rack-focus-reveal--pending {
+    filter: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

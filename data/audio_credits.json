@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "generated_at": "2026-12-26",
+    "mastering": "ffmpeg high-pass wind filter (115 Hz), EBU R128 loudnorm (-16 LUFS), 60-80ms smooth fades, 44.1 kHz 192 kbps MP3. Wing-flight attenuated by exactly 40% (0.6x / -4.44 dB).",
+    "zero_synthetic_audio": true,
+    "rock_pigeon_call_bank_size": 10
+  },
+  "tracks": [
+    {
+      "id": "rock-pigeon-bank-user",
+      "file": "/audio/rock-coo-01.mp3 .. /audio/rock-coo-04.mp3",
+      "species_zh": "原鴿 / 都市野鴿（4 段自然變奏咕聲）",
+      "species_scientific": "Columba livia",
+      "description_zh": "從用戶提供之真實原鴿咕咕聲實錄擷取 4 段不同語氣（輕柔問候、雙連音、活潑滾音、溫暖巢鳴）",
+      "source_title": "User-provided real Rock Pigeon coo reference (4 natural variations)",
+      "source_url": "https://hongkongpigeondoverescue.org/",
+      "direct_media_url": "/audio/rock-coo-01.mp3",
+      "author": "Project Reference Recording",
+      "license": "Authorized for project use",
+      "license_url": "https://hongkongpigeondoverescue.org/",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "rock-pigeon-xc539061",
+      "file": "/audio/rock-coo-05.mp3 .. /audio/rock-coo-07.mp3",
+      "species_zh": "原鴿 / 野外原鴿（3 段 Xeno-canto 實錄）",
+      "species_scientific": "Columba livia",
+      "description_zh": "Wikimedia Commons 收錄之 Xeno-canto 原鴿野外實景錄音（3 段獨立自然叫聲）",
+      "source_title": "Columba livia - Rock Dove XC539061.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AColumba_livia_-_Rock_Dove_XC539061.mp3",
+      "direct_media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Columba_livia_-_Rock_Dove_XC539061.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Marie-Lan Taÿ Pamart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "rock-pigeon-xc541143",
+      "file": "/audio/rock-coo-08.mp3 .. /audio/rock-coo-09.mp3",
+      "species_zh": "原鴿 / 野外原鴿（2 段晨間實錄）",
+      "species_scientific": "Columba livia",
+      "description_zh": "Wikimedia Commons 收錄之 Xeno-canto 晨間原鴿野外實景錄音（2 段清朗滾鳴與求偶聲）",
+      "source_title": "Columba livia - Rock Dove XC541143.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AColumba_livia_-_Rock_Dove_XC541143.mp3",
+      "direct_media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Columba_livia_-_Rock_Dove_XC541143.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Marie-Lan Taÿ Pamart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "rock-pigeon-cri",
+      "file": "/audio/rock-coo-10.mp3",
+      "species_zh": "原鴿 / 經典渾厚咕嚕聲",
+      "species_scientific": "Columba livia",
+      "description_zh": "Wikimedia Commons 經典原鴿實景滾音咕咕聲",
+      "source_title": "Cri-du-pigeon.ogg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACri-du-pigeon.ogg",
+      "direct_media_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cri-du-pigeon.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Laurent Delferiere",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "spotted-dove-call",
+      "file": "public/audio/spotted-dove-call.mp3",
+      "species_zh": "香港原生 珠頸斑鳩",
+      "species_scientific": "Spilopelia chinensis",
+      "description_zh": "真實珠頸斑鳩（Spilopelia chinensis）溫柔三音節鳴叫野外錄音（「咕—咕咕！」）。",
+      "source_title": "File:Spotted dove (Spilopelia chinensis) 20190902 080122.wav",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spotted_dove_(Spilopelia_chinensis)_20190902_080122.wav",
+      "direct_media_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Spotted_dove_%28Spilopelia_chinensis%29_20190902_080122.wav",
+      "author": "Manoj Karingamadathil",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "pigeon-wing-flight",
+      "file": "public/audio/pigeon-wing-flight.mp3",
+      "species_zh": "原鴿真實拍翼飛行",
+      "species_scientific": "Columba livia",
+      "description_zh": "真實原鴿展翅拍翼實景錄音（已依 QC 指示精準調降 40% 音量 / -4.4 dB，80ms 平滑淡入淡出）",
+      "source_title": "Pigeons flying by mcmikai (Freesound #532180)",
+      "source_url": "https://freesound.org/people/mcmikai/sounds/532180/",
+      "direct_media_url": "https://cdn.freesound.org/previews/532/532180_9735871-hq.mp3",
+      "author": "mcmikai",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrieved_at": "2026-12-25"
+    }
+  ]
+}

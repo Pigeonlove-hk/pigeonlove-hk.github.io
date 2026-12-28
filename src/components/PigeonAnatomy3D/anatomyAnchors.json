@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cere",
+    "label": "白鼻哥",
+    "color": "#CBD5E1",
+    "localPos": [0.0, 1.33, 0.54],
+    "normalDir": [0.0, 0.25, 0.97],
+    "focusYawDeg": 32,
+    "preferZone": "top-right"
+  },
+  {
+    "id": "neck",
+    "label": "紫灰綠毛",
+    "color": "#2DD4BF",
+    "localPos": [0.2, 1.04, 0.28],
+    "normalDir": [0.65, 0.15, 0.74],
+    "focusYawDeg": 55,
+    "preferZone": "mid-right"
+  },
+  {
+    "id": "eye",
+    "label": "340°超闊視角",
+    "color": "#FB923C",
+    "localPos": [0.21, 1.38, 0.34],
+    "normalDir": [0.82, 0.25, 0.51],
+    "focusYawDeg": 78,
+    "preferZone": "top-left"
+  },
+  {
+    "id": "wing",
+    "label": "雙黑翼帶",
+    "color": "#38BDF8",
+    "localPos": [-0.41, 0.72, -0.16],
+    "normalDir": [-0.88, 0.1, -0.46],
+    "focusYawDeg": -110,
+    "preferZone": "top-left"
+  },
+  {
+    "id": "breast",
+    "label": "圓潤胸肌",
+    "color": "#F59E0B",
+    "localPos": [0.0, 0.64, 0.54],
+    "normalDir": [0.0, -0.1, 0.99],
+    "focusYawDeg": -24,
+    "preferZone": "mid-left"
+  },
+  {
+    "id": "feet",
+    "label": "粉紅3+1趾",
+    "color": "#FB7185",
+    "localPos": [0.13, 0.05, 0.16],
+    "normalDir": [0.25, -0.1, 0.96],
+    "focusYawDeg": 22,
+    "preferZone": "bottom-left"
+  }
+]

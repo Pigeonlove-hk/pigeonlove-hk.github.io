@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local scratch, uploads, QA captures & internal task contracts
+upload/
+public/raw-photos/
+scratch/
+qc_*.png
+*.mp4
+*.zip
+*_CONTRACT.yaml
+TASK_STATE.yaml
+SPEC.md
+.env
+.env.*
